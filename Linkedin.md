@@ -109,7 +109,8 @@ I know you're probably inundated with these messages but I have to try.
 I've completed a diploma in Full Stack Development & 
 I've been working for a company in London the past 6 months,
  maintaining and designing websites. I've designed a good few sites now, and become confident with html/css. 
-I like how you make sites from scratch because that's what I've had to do, as I've learnt all about the frontend.I would love an opportunity to work for you. 
+I like how you make sites from scratch because that's what I've had to do, as I've learnt all about the frontend.
+I would love an opportunity to work for you. 
 Thanks for reading,
 John
 ```
