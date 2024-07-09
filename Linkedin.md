@@ -15,7 +15,9 @@
 # Job Applications
 Will try local job search
 
-## Linkedin Search
+## Linkedin Local Companies
+
+Search `keyword` - websites/python/software && `companies` && location= Meath
 
 Put 'python' & 'Meath' into LinkedIn
 * Applied for job here -> messaged directly to their contact - said I'd been 6 months with 2Toucans & finished course -> also said I'd start for free
