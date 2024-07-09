@@ -1,0 +1,99 @@
+# LinkedIn Activity
+
+[linkedin](https://www.linkedin.com/feed/)
+
+* Wrote bash aliases 
+=> 12 likes all friends/colleagues
+* Completed tmux setup article on medium to post to linkedIn
+:tada: First follower on medium
+![image](https://github.com/JWalshe86/dotfiles_github/assets/139468339/7ed19fff-8225-4d78-9174-25781119f537)
+
+=> 4 likes - all colleagues
+* Wrote on finding direct url on linkedIn
+=> six likes all colleagues
+
+# Job Applications
+Will try local job search
+
+## Linkedin Search
+
+Put 'python' & 'Meath' into LinkedIn
+* Applied for job here -> messaged directly to their contact - said I'd been 6 months with 2Toucans & finished course -> also said I'd start for free
+https://www.personalized-software.ie/
+* Applied directly - [leastsoftware](https://leastsoftware.com/contact/)
+```
+Hi,
+
+I love your site and how you leverage data to provide deeper insights into food. My name is John, and I live nearby in Navan. I've been working as a Software Developer for a London-based company for the past six months and recently completed a diploma in Full Stack Development.
+
+I noticed that many of the skills highlighted on your page align with my experience. For instance, I work with databases like PostgreSQL and MySQL daily and have extensive experience in statistical analysis from my previous career in psychology.
+
+Currently, my role in the UK is unpaid, so I am eager to find a paid position and advance my career. I would be thrilled to contribute to your team, even if it means starting as an unpaid intern. I'd love to discuss this opportunity over coffee.
+
+Thank you for your time.
+
+Best regards,
+John
+
+www.linkedin.com/in/john-walshe86
+https://github.com/JWalshe86
+
+```
+
+Applying for [nutritics](https://www.nutritics.com/)
+
+Put the following through chat gpt & added my linkedin & github accounts
+
+```
+Hi,
+
+I love your site and how you leverage data to provide deeper insights into food. My name is John, and I live nearby in Navan. I've been working as a Software Developer for a London-based company for the past six months and recently completed a diploma in Full Stack Development.
+
+I noticed that many of the skills highlighted on your page align with my experience. For instance, I work with databases like PostgreSQL and MySQL daily and have extensive experience in statistical analysis from my previous career in psychology.
+
+Currently, my role in the UK is unpaid, so I am eager to find a paid position and advance my career. I would be thrilled to contribute to your team, even if it means starting as an unpaid intern. I'd love to discuss this opportunity over coffee.
+
+Thank you for your time.
+
+Best regards,
+John
+
+www.linkedin.com/in/john-walshe86
+https://github.com/JWalshe86
+```
+
+
+Applied for https://www.memotech.ie/ with the below. Found them on linked by inputting 'websites' & location 'Meath'
+```
+Hi,
+
+My name is John, and I live nearby in Navan. I've been working as a Software Developer for a London-based company for the past six months and recently completed a diploma in Full Stack Development. I noticed that many of the skills highlighted on your page align with my experience. I've created a full (front & backend) online plant store, which uses stripe and postgres. https://mcplantsnavan-4138e934fd9d.herokuapp.com/
+
+ would be thrilled to contribute to your team, even if it means starting as an intern. I'd love to discuss this opportunity over coffee.
+
+Thank you for your time.
+
+Best regards,
+John
+
+www.linkedin.com/in/john-walshe86
+https://github.com/JWalshe86
+```
+
+Applied [designburst](https://designburst.ie/design-services-for-business/)
+
+```
+Hi,
+
+Wow! Your site looks amazing. My name is John, and I live nearby in Navan. I've been working as a Software Developer for a London-based company (maintaining & designing websites) for the past six months and recently completed a diploma in Full Stack Development. I noticed that many of the skills highlighted on your page align with my experience. I've just created a full (front & backend) online plant store, which uses stripe and postgres. I think the designs pretty good too https://mcplantsnavan-4138e934fd9d.herokuapp.com/
+
+I would be thrilled to contribute to your team, even if it means starting as an intern. I'd love to discuss this opportunity over coffee.
+
+Thank you for your time.
+
+Best regards,
+John
+
+www.linkedin.com/in/john-walshe86
+https://github.com/JWalshe86
+```
