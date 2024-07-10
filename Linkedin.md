@@ -175,7 +175,20 @@ Storani Careers
 
 Emailing hello@marketsizer.io
 
+```
+Hi,
 
+My names John. Your website looks awesome. Love the idea of creating insights through data. I recently completed a diploma in Full Stack Development and have spent the last six months working for a company in London, maintaining and designing websites. I'm basically trying to get my foot on the ladder regards software development. I've just created a large online plant store
+https://mcplantsnavan-4138e934fd9d.herokuapp.com/ as part of my final year project. I've lots of experience with github and using agile. I also have a background in Psychology and Management, which may help.
+
+Please have a look at my github/linkedIn
+
+Thanks for your time,
+John
+
+https://github.com/JWalshe86/
+http://www.linkedin.com/in/john-walshe86
+```
 
 
 
