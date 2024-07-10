@@ -12,6 +12,8 @@
 * Wrote on finding direct url on linkedIn
 => six likes all colleagues
 
+# LinkedIn Site Updates
+
 # Job Applications
 ![image](https://github.com/JWalshe86/career/assets/139468339/b00c173a-f00c-4bdd-93b3-d3a51190bd26)
 
