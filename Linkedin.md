@@ -14,6 +14,15 @@
 
 # LinkedIn Site Updates
 
+Background change to something more generic but IT related. 
+
+![image](https://github.com/JWalshe86/career/assets/139468339/bae8936e-c6a2-41e7-94c3-93cd64375e7f)
+
+Added last two CI projects to featured section
+![image](https://github.com/JWalshe86/career/assets/139468339/e547c7a2-d8c7-4b9c-9060-3c4331df2a26)
+
+
+
 # Job Applications
 ![image](https://github.com/JWalshe86/career/assets/139468339/b00c173a-f00c-4bdd-93b3-d3a51190bd26)
 
@@ -163,6 +172,8 @@ Roughly 600 people
 Market Sizer Data Driven Decisions
 
 Storani Careers
+
+Emailing hello@marketsizer.io
 
 
 
