@@ -114,7 +114,6 @@ I would love an opportunity to work for you.
 Thanks for reading,
 John
 ```
-## Linkedin Where Code Institute Alumni Worked
 
 Tried https://www.woollymammoth.ie/
 
@@ -151,6 +150,7 @@ John
 https://github.com/JWalshe86/
 http://www.linkedin.com/in/john-walshe86
 ```
+## Linkedin Where Code Institute Alumni Worked
 
 
 
