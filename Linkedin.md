@@ -152,5 +152,20 @@ http://www.linkedin.com/in/john-walshe86
 ```
 ## Linkedin Where Code Institute Alumni Worked
 
+Go to people - all filters - then companies - then past schools - then 'code institute'
+
+Roughly 600 people
+
+[paula hickey](https://www.linkedin.com/in/paulashickey/)ula hickey](https://www.linkedin.com/in/paulashickey/)
+
+Market Sizer Data Driven Decisions
+
+Storani Careers
+
+
+
+
+
+
 
 
