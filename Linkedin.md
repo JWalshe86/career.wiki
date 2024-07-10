@@ -115,3 +115,42 @@ Thanks for reading,
 John
 ```
 ## Linkedin Where Code Institute Alumni Worked
+
+Tried https://www.woollymammoth.ie/
+
+```
+Hi,
+
+I love your site! However, I wouldn't put sweetener in my coffee. 😜
+
+I recently completed a diploma in Full Stack Development and have spent the last six months working for a company in London, maintaining and designing websites. After exploring your site, I believe the skills I've developed over the past two years could be a valuable asset to Wolly Mammoth Design. I'm eager to start my journey in software development and would be grateful for any opportunity you could offer. I'd be happy to meet for a coffee—Nobbers isn't too far. 
+
+Please have a look at my github/linkedIn
+
+Thanks for your time,
+John
+
+https://github.com/JWalshe86/
+[www.linkedin.com/in/john-walshe86](http://www.linkedin.com/in/john-walshe86)
+
+```
+Emailed gearoid from The Upping Company Navan
+
+```
+Hi Gearoid,
+
+My names John. When I saw that you're based in my hometown Navan I said I had to contact you. I recently completed a diploma in Full Stack Development and have spent the last six months working for a company in London, maintaining and designing websites. I'm basically trying to get my foot on the ladder regards software development. I've just created a large online plant store 
+https://mcplantsnavan-4138e934fd9d.herokuapp.com/ as part of my final year project. I've loads of experience with github and using agile. I also have a background in Psychology and Management, which may help. 
+
+Please have a look at my github/linkedIn
+
+Thanks for your time,
+Would be happy to meet for a coffee
+John
+
+https://github.com/JWalshe86/
+http://www.linkedin.com/in/john-walshe86
+```
+
+
+
