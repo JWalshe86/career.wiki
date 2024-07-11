@@ -144,6 +144,11 @@ https://github.com/JWalshe86/
 [www.linkedin.com/in/john-walshe86](http://www.linkedin.com/in/john-walshe86)
 
 ```
+
+
+![image](https://github.com/JWalshe86/career/assets/139468339/4103d85d-81d4-4ffd-8928-5eda3f2ec345)
+
+Michael - will contact 2 of his companies re work & ask a colleague
 Emailed gearoid from The Upping Company Navan
 
 ```
@@ -191,12 +196,8 @@ http://www.linkedin.com/in/john-walshe86
 ```
 
 Direct messaged storoni careers
+![image](https://github.com/JWalshe86/career/assets/139468339/3477c0b3-b623-4fe4-8766-7f052464a765)
 
-## Outcomes
-
-![image](https://github.com/JWalshe86/career/assets/139468339/4103d85d-81d4-4ffd-8928-5eda3f2ec345)
-
-Michael - will contact 2 of his companies re work & ask a colleague
 
 ## Useful Sites
 
