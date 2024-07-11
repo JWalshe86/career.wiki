@@ -1,5 +1,21 @@
 # LinkedIn Activity
 
+## Search methods
+
+[searching past jobs](https://medium.com/@walshejohnnyw7/33b2dcc7d3cc)
+
+I decided to search for other students who attended the same bootcamp as me, so I could see where they got jobs and hopefully I could follow suit. However, through my search I was founding many who weren't employed or still doing the course. I wanted to find those who had completed the course and found work. Luckily there's a way. 
+Type in a keyword you wish to search for a job around e.g 'website development'
+
+Then click on 'people'.
+Now to the right of the screen click 'all filters'
+Now scroll down & click 'past companies' and enter your course:
+Now you should get all those who 'worked' in the past at your bootcamp
+I also looked into this [Use LinkedIn To Easily Find Alumni | LinkedIn](https://www.linkedin.com/pulse/use-linkedin-easily-find-alumni-hannah-morgan/)
+
+Go to your course website
+Click the 'Alumni' button - this is for people who have graduated & declared this on linkedin
+
 [linkedin](https://www.linkedin.com/feed/)
 
 * Wrote bash aliases 
