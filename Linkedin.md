@@ -198,6 +198,11 @@ http://www.linkedin.com/in/john-walshe86
 Direct messaged storoni careers
 ![image](https://github.com/JWalshe86/career/assets/139468339/3477c0b3-b623-4fe4-8766-7f052464a765)
 
+## Career Fairs
+
+[Ryanair](https://careers.ryanair.com/jobs/hq-careers-open-day-friday-12th-of-july/)
+
+Applied for the Ryanair careers open day
 
 ## Useful Sites
 
