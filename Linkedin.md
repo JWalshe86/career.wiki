@@ -196,5 +196,9 @@ Direct messaged storoni careers
 
 ![image](https://github.com/JWalshe86/career/assets/139468339/4103d85d-81d4-4ffd-8928-5eda3f2ec345)
 
+Michael - will contact 2 of his companies re work & ask a colleague
 
+## Useful Sites
+
+* Look into https://www.reddit.com/r/DevelEire/
 
