@@ -214,6 +214,43 @@ http://www.linkedin.com/in/john-walshe86
 Direct messaged storoni careers
 ![image](https://github.com/JWalshe86/career/assets/139468339/3477c0b3-b623-4fe4-8766-7f052464a765)
 
+* [Michelle Corrigan-McLoughlin](https://www.linkedin.com/in/michelle-corrigan-mcloughlin/)
+Data Analyst Peroptyx
+Emailed Peroptyx
+
+```
+Hi Peroptyx person,
+
+My names John. My families actually from Breaffy- small world. Love your philosophy of rewarding experimentation & openness to feedback. I recently completed a diploma in Full Stack Development and have spent the last six months working for a company in London, maintaining and designing websites. I've done a lot of work on databases, especially postgres and mysql. I've just created a large online plant store
+https://mcplantsnavan-4138e934fd9d.herokuapp.com/ as part of my final year project. I've lots of experience with github and using agile. I also have a background in Psychology (which involved data analysis) and Management, which may help.
+
+I'm trying to get a footing into the sector.
+
+Please have a look at my github/linkedIn
+
+Thanks for your time,
+John
+
+https://github.com/JWalshe86/
+http://www.linkedin.com/in/john-walshe86
+```
+
+[Bogdan B](https://www.linkedin.com/in/bogdan-b-ba1807198/)
+
+Emailed DataAnnotation where Bogdan B works
+
+I got a message saying 'thanks for completing the starter assessment' but it only took me a minute to complete? Is that normal? 
+
+I've updated my profile with my skills & paypal email.
+
+Is there anything I need to do next?
+
+Thanks,
+
+John
+
+### Where CI Alumni have worked end
+
 ## Career Fairs
 
 [Ryanair](https://careers.ryanair.com/jobs/hq-careers-open-day-friday-12th-of-july/)
