@@ -249,7 +249,26 @@ Thanks,
 
 John
 
+```
+
+Direct emailed [jbcole](https://jbcole.co.uk/work/) through Sunny Hebbar
+Hi,
+
+I love your site! 
+
+I recently completed a diploma in Full Stack Development and have spent the last six months working for a company in London, maintaining and designing websites. Looking at what you do, I believe the skills I've developed over the past two years could be a valuable asset to J B Cole UK. I'm eager to start my journey in software development and would be grateful for any opportunity you could offer.
+
+Please have a look at my github/linkedIn
+
+Thanks for your time,
+John
+
+https://github.com/JWalshe86/
+[[www.linkedin.com/in/john-walshe86](http://www.linkedin.com/in/john-walshe86)](http://www.linkedin.com/in/john-walshe86%5D(http://www.linkedin.com/in/john-walshe86))
+
+```
 ### Where CI Alumni have worked end
+
 
 
 
