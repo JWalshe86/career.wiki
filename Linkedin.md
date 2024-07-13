@@ -267,6 +267,9 @@ https://github.com/JWalshe86/
 [[www.linkedin.com/in/john-walshe86](http://www.linkedin.com/in/john-walshe86)](http://www.linkedin.com/in/john-walshe86%5D(http://www.linkedin.com/in/john-walshe86))
 
 ```
+
+Added Ireland through the locations filter & down to 57
+
 ### Where CI Alumni have worked end
 
 
