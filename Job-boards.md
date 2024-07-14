@@ -1,0 +1,11 @@
+Applied for a Code Institute role advertised on LinkedIn [Learner Engagement Success and Care Manager](https://app.occupop.com/shared/job/learner-engagement-success-and-care-mana-602875/linkedin)
+
+
+Taladria Full Stack Developer Role
+```
+Hi, 
+My names John. I have all the skills and experience required for this roll. I just completed a Diploma in Full Stack Development. Additionally, I've been working as a Software Developer for the past 6 months. I'm very comfortable with front end languages like python and javascript. I'm also comfortable with using php to link with backend databases like mysql. If you look at my linkedin or github you will see evidence for all I've stated.
+Look forward to hearing from you,
+Kind regards,
+John
+```
