@@ -19,5 +19,6 @@ Installing [allauth](https://docs.allauth.org/en/latest/installation/quickstart.
 Not sure what to put in here
 ![image](https://github.com/user-attachments/assets/0cdcb586-c0eb-43bb-9dda-fb93913975c5)
 
+![image](https://github.com/user-attachments/assets/5425b765-8bc8-406b-a908-8959f692b8d6)
 
 
