@@ -6,3 +6,6 @@ Recommended to use [ngrok](https://ngrok.com/) to use https
 ![image](https://github.com/user-attachments/assets/b880fce9-105d-44bf-8684-70f21be910e1)
 
 ![image](https://github.com/user-attachments/assets/e37e99ac-58c8-4be9-8f35-b9d32282f93d)
+
+Inserted this to settings.py
+![image](https://github.com/user-attachments/assets/d5bd6601-be94-41fd-ad95-cc9dd1aa0424)
