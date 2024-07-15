@@ -9,3 +9,5 @@ Recommended to use [ngrok](https://ngrok.com/) to use https
 
 Inserted this to settings.py
 ![image](https://github.com/user-attachments/assets/d5bd6601-be94-41fd-ad95-cc9dd1aa0424)
+
+![image](https://github.com/user-attachments/assets/056c1076-13c6-4b25-8a6a-5d96faede6e2)
