@@ -13,3 +13,11 @@ Inserted this to settings.py
 ![image](https://github.com/user-attachments/assets/056c1076-13c6-4b25-8a6a-5d96faede6e2)
 
 ![image](https://github.com/user-attachments/assets/cc545144-731d-47b1-a67f-39472319b8f3)
+
+Installing [allauth](https://docs.allauth.org/en/latest/installation/quickstart.html)
+
+Not sure what to put in here
+![image](https://github.com/user-attachments/assets/0cdcb586-c0eb-43bb-9dda-fb93913975c5)
+
+
+
