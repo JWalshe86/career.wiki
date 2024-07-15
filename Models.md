@@ -1,0 +1,1 @@
+Will try this to [use excel data in django model](https://youtu.be/xCor0-Uxk-Q?si=hbGNIlJrBNy82ZiR)
