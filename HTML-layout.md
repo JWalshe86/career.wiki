@@ -2,3 +2,6 @@ Create css for job_searches.html
 
 Google sheet input appears with bootstrap enabled using {% extends base.html %}
 ![image](https://github.com/user-attachments/assets/e9da37ad-3475-441c-8702-5f817b16e7b2)
+
+Going to push to google sheets from this form instead of importing
+![image](https://github.com/user-attachments/assets/b3eb71aa-9f13-4365-b958-1b71bd6e3b5c)
