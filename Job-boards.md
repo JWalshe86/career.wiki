@@ -9,3 +9,6 @@ Look forward to hearing from you,
 Kind regards,
 John
 ```
+
+## Graduate Role
+![image](https://github.com/user-attachments/assets/1d2ab38f-eb44-43eb-9886-07fe87560398)
