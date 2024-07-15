@@ -1,1 +1,1 @@
-Will try this to [use excel data in django model](https://youtu.be/xCor0-Uxk-Q?si=hbGNIlJrBNy82ZiR)
+Will try this to [use excel data in django model](https://www.meanpug.com/sync-data-to-and-from-google-sheets-with-django-gsheets/)
