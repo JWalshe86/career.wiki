@@ -1,1 +1,1 @@
-[Linkedin](https://www.linkedin.com/in/john-walshe86/)  [Edit_HTML](https://github.com/JWalshe86/career/wiki/HTML-layout/_edit)
+[Edit_HTML](https://github.com/JWalshe86/career/wiki/HTML-layout/_edit)
