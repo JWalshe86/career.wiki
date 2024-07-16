@@ -288,6 +288,7 @@ Applied - American company - translate English to Irish
 Cold email BestOfComponents.com
 ![image](https://github.com/user-attachments/assets/ed61e50c-199a-4269-bf6d-6426a824070e)
 
+Direct messaged Kefron
 
 ### Where CI Alumni have worked end
 
