@@ -29,6 +29,11 @@ Put these into .vimrc
 [youtube how connect django to mysql](https://youtu.be/5g_xIwxLSJk?si=hWtP8qoIBqKaIglB)
 
 ### [Installing mysql workbench](https://dev.mysql.com/doc/workbench/en/wb-installing-linux.html)
+To run use: 
+```
+mysql-workbench-community
+```
+
 
 ![image](https://github.com/user-attachments/assets/ea992186-1df1-4c0c-becf-e760948b1fd7)
 
