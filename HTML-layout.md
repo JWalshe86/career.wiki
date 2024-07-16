@@ -49,4 +49,6 @@ z /opt/lampp/lib/mysql/
 
 ![image](https://github.com/user-attachments/assets/cb83d613-e1e4-4b01-a78d-d43bcde6f0ea)
 
+I think this is my issue:
+![image](https://github.com/user-attachments/assets/9459cc42-92f1-4f10-8b93-51addeaebaa6)
 
