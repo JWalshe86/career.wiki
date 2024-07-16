@@ -33,3 +33,7 @@ Put these into .vimrc
 ![image](https://github.com/user-attachments/assets/ea992186-1df1-4c0c-becf-e760948b1fd7)
 
 ![image](https://github.com/user-attachments/assets/a1cfd2a8-4c83-4437-b2a0-a6d03d6fbb52)
+
+Installed mysqlclient
+![image](https://github.com/user-attachments/assets/3003da5e-8b7c-48d3-b213-ba2b306e9482)
+
