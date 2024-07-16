@@ -20,3 +20,9 @@ Arthur Cox
 
 ## Graduate Role
 ![image](https://github.com/user-attachments/assets/1d2ab38f-eb44-43eb-9886-07fe87560398)
+
+## Online Tutor
+![image](https://github.com/user-attachments/assets/7c101bf2-71ab-40ca-b20d-693a864ac402)
+
+
+
