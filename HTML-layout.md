@@ -76,3 +76,9 @@ Locally installing phpmyadmin
 ```
 sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl
 ```
+
+![image](https://github.com/user-attachments/assets/fc0db89c-fa0f-4440-839c-c1c4f7b097ff)
+
+For access denied for root@localhost error:
+![image](https://github.com/user-attachments/assets/8b97d755-0770-4dfb-9076-4efac42fa4da)
+
