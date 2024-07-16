@@ -71,3 +71,8 @@ mysql is running:
 🎉 Connecting to mysql from django career project
 ![image](https://github.com/user-attachments/assets/b241e20e-47ab-441b-a451-b71c8a30e7bb)
 
+###
+Locally installing phpmyadmin
+```
+sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl
+```
