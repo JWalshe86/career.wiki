@@ -285,6 +285,10 @@ Applied to it technical job support in Thailand
 Applied - American company - translate English to Irish
 ![image](https://github.com/user-attachments/assets/d1edd2bf-236b-40e4-87ea-db3e40dc109b)
 
+Cold email BestOfComponents.com
+![image](https://github.com/user-attachments/assets/ed61e50c-199a-4269-bf6d-6426a824070e)
+
+
 ### Where CI Alumni have worked end
 
 
