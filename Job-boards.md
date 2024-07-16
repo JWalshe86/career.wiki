@@ -10,5 +10,11 @@ Kind regards,
 John
 ```
 
+Messaged Brightwater lady directly
+```
+![image](https://github.com/user-attachments/assets/403d00f3-bb0a-4d49-8668-1492818fbb56)
+```
+
+
 ## Graduate Role
 ![image](https://github.com/user-attachments/assets/1d2ab38f-eb44-43eb-9886-07fe87560398)
