@@ -31,3 +31,5 @@ Put these into .vimrc
 ### [Installing mysql workbench](https://dev.mysql.com/doc/workbench/en/wb-installing-linux.html)
 
 ![image](https://github.com/user-attachments/assets/ea992186-1df1-4c0c-becf-e760948b1fd7)
+
+![image](https://github.com/user-attachments/assets/a1cfd2a8-4c83-4437-b2a0-a6d03d6fbb52)
