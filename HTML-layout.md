@@ -83,3 +83,8 @@ For access denied for root@localhost error:
 ![image](https://github.com/user-attachments/assets/8b97d755-0770-4dfb-9076-4efac42fa4da)
 
 ![image](https://github.com/user-attachments/assets/0052f46d-c177-4b2e-948c-b95f644cd848)
+
+🎉 
+Connected to mysql using DBeaver 24.1.2
+![image](https://github.com/user-attachments/assets/486ca335-c62f-4037-819a-cb68c93a3658)
+
