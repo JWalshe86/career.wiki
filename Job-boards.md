@@ -14,6 +14,8 @@ Messaged Brightwater lady directly
 ```
 ![image](https://github.com/user-attachments/assets/403d00f3-bb0a-4d49-8668-1492818fbb56)
 ```
+Arthur Cox
+![image](https://github.com/user-attachments/assets/1c5fb665-1f5b-4928-94f4-5776761ce255)
 
 
 ## Graduate Role
