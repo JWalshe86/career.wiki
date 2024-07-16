@@ -3,3 +3,5 @@
 
 * Applied Version 1 training academy 
 ![image](https://github.com/user-attachments/assets/62ee81ed-9639-4274-bd60-5f5b34c2d0d9)
+
+* ADI (Thailand/Limerick) Graduate programme
