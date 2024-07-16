@@ -282,6 +282,8 @@ John
 Applied to it technical job support in Thailand
 ![image](https://github.com/user-attachments/assets/018aa26d-88f1-42a0-b836-82e2bdfffe41)
 
+Applied - American company - translate English to Irish
+![image](https://github.com/user-attachments/assets/d1edd2bf-236b-40e4-87ea-db3e40dc109b)
 
 ### Where CI Alumni have worked end
 
