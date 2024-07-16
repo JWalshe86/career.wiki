@@ -45,6 +45,11 @@ Should be in
 ```
 z /opt/lampp/lib/mysql/
 ```
+:bug: have you installed mysqlclient?
+
+This appeared to fix it
+![image](https://github.com/user-attachments/assets/0ff980b1-f297-4c6e-8360-188059b2acf5)
+
 
 
 ![image](https://github.com/user-attachments/assets/cb83d613-e1e4-4b01-a78d-d43bcde6f0ea)
@@ -54,3 +59,10 @@ I think this is my issue:
 
 mysql is running:
 ![image](https://github.com/user-attachments/assets/d38a00d9-703a-43bf-8b56-2f96f41fdeca)
+
+:bug:
+![image](https://github.com/user-attachments/assets/56330871-c563-4e79-b8f9-d77dddc6fd36)
+
+🎉 Connecting to mysql from django career project
+![image](https://github.com/user-attachments/assets/b241e20e-47ab-441b-a451-b71c8a30e7bb)
+
