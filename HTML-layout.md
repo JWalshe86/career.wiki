@@ -11,3 +11,4 @@ Going to push to google sheets from this form instead of importing
 Using [Learn how to master building and interacting with databases within a Django project](https://www.udemy.com/course/django-4x-orm-mastery/learn/lecture/42084908#overview)
 
 Going to try [vim-dadbod](https://github.com/tpope/vim-dadbod)
+[vim dad-bod youtube review](https://youtu.be/ALGBuFLzDSA?si=2YtKcD_XJPHUgWYW)
