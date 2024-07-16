@@ -5,3 +5,5 @@ Google sheet input appears with bootstrap enabled using {% extends base.html %}
 
 Going to push to google sheets from this form instead of importing
 ![image](https://github.com/user-attachments/assets/b3eb71aa-9f13-4365-b958-1b71bd6e3b5c)
+
+## link to mysql
