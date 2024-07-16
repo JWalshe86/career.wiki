@@ -13,3 +13,9 @@ Using [Learn how to master building and interacting with databases within a Djan
 Going to try [vim-dadbod](https://github.com/tpope/vim-dadbod)
 
 [vim dad-bod youtube review](https://youtu.be/ALGBuFLzDSA?si=2YtKcD_XJPHUgWYW)
+
+DB command working
+![image](https://github.com/user-attachments/assets/ab490e47-9a41-49fc-9df2-4323f63aa5b9)
+
+DBUI Working & Autocomplete
+![image](https://github.com/user-attachments/assets/66203493-bd16-43e5-936a-3b6289098525)
