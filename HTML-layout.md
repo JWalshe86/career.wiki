@@ -26,3 +26,5 @@ Put these into .env
 Put these into .vimrc
 ![image](https://github.com/user-attachments/assets/20dd4ab6-c4c4-4625-ba9b-c1f054cc9bad)
 
+[youtube how connect django to mysql](https://youtu.be/5g_xIwxLSJk?si=hWtP8qoIBqKaIglB)
+
