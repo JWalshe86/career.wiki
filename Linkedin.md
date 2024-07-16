@@ -271,8 +271,14 @@ https://github.com/JWalshe86/
 Added Ireland through the locations filter & down to 57
 
 Adam Gilroy - PFH Technology Group - Applied for graduate position
-
-
+```
+Cold messaged Manakau 
+Hi,
+My names John. I just completed a Diploma in Full Stack Development. Additionally, I've been working as a Software Developer for the past 6 months. I'm very comfortable with front end languages like python and javascript. I'm also comfortable with using php to link with backend databases like mysql. If you look at my linkedin or github you will see evidence for all I've stated. I'm trying to break in to this industry and Manakau looks awesome.
+Look forward to hearing from you,
+Kind regards,
+John
+```
 
 ### Where CI Alumni have worked end
 
