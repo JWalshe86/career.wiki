@@ -19,3 +19,10 @@ DB command working
 
 DBUI Working & Autocomplete
 ![image](https://github.com/user-attachments/assets/66203493-bd16-43e5-936a-3b6289098525)
+
+Using [vim-dadbod-ui readme](https://github.com/kristijanhusak/vim-dadbod-ui?tab=readme-ov-file#through-environment-variables)
+Put these into .env 
+![image](https://github.com/user-attachments/assets/042eddc6-f10f-4b32-be0a-63fa0d618086)
+Put these into .vimrc
+![image](https://github.com/user-attachments/assets/20dd4ab6-c4c4-4625-ba9b-c1f054cc9bad)
+
