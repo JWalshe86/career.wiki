@@ -52,3 +52,5 @@ z /opt/lampp/lib/mysql/
 I think this is my issue:
 ![image](https://github.com/user-attachments/assets/9459cc42-92f1-4f10-8b93-51addeaebaa6)
 
+mysql is running:
+![image](https://github.com/user-attachments/assets/d38a00d9-703a-43bf-8b56-2f96f41fdeca)
