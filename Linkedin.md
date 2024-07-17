@@ -303,6 +303,13 @@ Warm regarads,
 John
 ```
 
+7/10
+Vectra IT helpdesk
+
+```
+![image](https://github.com/user-attachments/assets/312641e5-fe53-40a4-b912-636621ba4e90)
+```
+
 
 ### Where CI Alumni have worked end
 
