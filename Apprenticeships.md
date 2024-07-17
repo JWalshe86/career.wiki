@@ -9,3 +9,24 @@
 * Gemmo AI
 ![image](https://github.com/user-attachments/assets/96f1f003-c923-48ba-96df-5fa376741a6f)
 
+4/10
+* Direct message Babylon - unpaid 
+```
+Hi,
+
+My names John. I've just completed a Diploma in Full Stack Development with Code Institute and I've been working as a Software Developer for a company in London since Christmas. I've lots of experience with php and linking it up with mysql. I'm very strong with both the front and backend. I know github and task management systems like JIRA very well. I've been known as being very good at figuring out bugs and fixing deep issues. 
+
+Look, I'm working for free for this company in London, so I might as well work for free for a company in Ireland - and build local connections as I hope to break into this new career. 
+
+Would happily chat whenever or meet for a coffee?
+
+Thanks for reading,
+
+Warm regards,
+
+John
+
+[John Walshe | LinkedIn](https://www.linkedin.com/in/john-walshe86/)
+
+[JWalshe86 (John Walshe) (github.com)](https://github.com/JWalshe86/)
+```
