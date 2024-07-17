@@ -105,6 +105,12 @@ With the following configs `python manage.py migrate` has no errors
 Tables in mysql db shown on DBEAVER
 ![image](https://github.com/user-attachments/assets/ca68ba55-772a-4918-8a38-aac6553e70cb)
 
+## Add job search info to db
+![image](https://github.com/user-attachments/assets/c846f9a2-21ac-4d8e-91ce-2536a282fcbf)
+
+🎉 
+Table entry being added to db
+![image](https://github.com/user-attachments/assets/3d1c28d1-b15d-4c12-a75f-1ab9b357d8a9)
 
 
 
