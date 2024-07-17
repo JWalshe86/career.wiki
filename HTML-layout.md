@@ -91,3 +91,22 @@ To start use
 🎉 
 Connected to mysql using DBeaver 24.1.2
 ![image](https://github.com/user-attachments/assets/486ca335-c62f-4037-819a-cb68c93a3658)
+
+### Creating database
+
+Created 'test_db' db in dbeaver
+![image](https://github.com/user-attachments/assets/c9309587-d2bb-47f9-ae29-e13a3c395a7d)
+Put in as name in settings.py
+![image](https://github.com/user-attachments/assets/0ff7094d-1b5c-46da-9ac5-e727b67aad23)
+
+With the following configs `python manage.py migrate` has no errors
+![image](https://github.com/user-attachments/assets/2328a67b-a0f6-40d3-af8b-c027e25108b8)
+
+Tables in mysql db shown on DBEAVER
+![image](https://github.com/user-attachments/assets/ca68ba55-772a-4918-8a38-aac6553e70cb)
+
+
+
+
+
+
