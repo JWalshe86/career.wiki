@@ -290,6 +290,20 @@ Cold email BestOfComponents.com
 
 Direct messaged Kefron
 
+Direct messaged Sarvani Harshita re Keelobyte 
+
+1/10
+```
+Hi Sarvani,
+
+Hope this finds you safe and well. Does Keelobyte solutions have a contact email? I was just hoping to send on my details, as I'm seeking job opportunities. Your assistance would be much appreciated.
+
+Warm regarads,
+
+John
+```
+
+
 ### Where CI Alumni have worked end
 
 
