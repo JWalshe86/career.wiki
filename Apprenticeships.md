@@ -28,5 +28,21 @@ John
 
 [John Walshe | LinkedIn](https://www.linkedin.com/in/john-walshe86/)
 
-[JWalshe86 (John Walshe) (github.com)](https://github.com/JWalshe86/)
+```
+
+5/10
+Health & Safety Specialist
+```
+I hope this finds you well,
+
+Although I've embarked on breaking into software development, I can't find work. However, I have the relevant qualifications for Health & Safety.  "Communications & Management Institute Occupational Health & Safety January 2023 – September 2023 (Accredited by IOSH)"
+
+I've lots of experience managing disability services, whereby I was responsible for safety. I've also worked in health for a decade. I would be happy to interview.
+
+Best regards,
+
+John
+[(2) John Walshe | LinkedIn](https://www.linkedin.com/in/john-walshe86/)
+
+
 ```
