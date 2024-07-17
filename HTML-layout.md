@@ -84,7 +84,10 @@ For access denied for root@localhost error:
 
 ![image](https://github.com/user-attachments/assets/0052f46d-c177-4b2e-948c-b95f644cd848)
 
+To start use
+```
+/usr/bin/dbeaver-ce 
+```
 🎉 
 Connected to mysql using DBeaver 24.1.2
 ![image](https://github.com/user-attachments/assets/486ca335-c62f-4037-819a-cb68c93a3658)
-
