@@ -64,5 +64,7 @@ Tailored job search form now sending data to mysql db
 🎉 
 ![image](https://github.com/user-attachments/assets/08709593-27fd-49d1-b63b-2d72df5d7dae)
 
+Added crispy forms & images are no longer always required
+![image](https://github.com/user-attachments/assets/1b1e6acd-76b0-44e8-99ac-cabc0da7f8c6)
 
 
