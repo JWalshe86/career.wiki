@@ -28,3 +28,5 @@ Arthur Cox
 2/10 Byterridge India
 ![image](https://github.com/user-attachments/assets/68bcdd2e-b580-4fb3-bd8d-ffd8fc8a3f7d)
 
+3/10 DXC Technology Junior Technical Support Bangladesh - Sofia
+
