@@ -53,9 +53,11 @@ z /opt/lampp/lib/mysql/
 :bug: have you installed mysqlclient?
 
 This appeared to fix it
-![image](https://github.com/user-attachments/assets/0ff980b1-f297-4c6e-8360-188059b2acf5)
+```
+import pymysql
 
-
+pymysql.install_as_MySQLdb()
+```
 
 ![image](https://github.com/user-attachments/assets/cb83d613-e1e4-4b01-a78d-d43bcde6f0ea)
 
@@ -97,7 +99,18 @@ Connected to mysql using DBeaver 24.1.2
 Created 'test_db' db in dbeaver
 ![image](https://github.com/user-attachments/assets/c9309587-d2bb-47f9-ae29-e13a3c395a7d)
 Put in as name in settings.py
-![image](https://github.com/user-attachments/assets/0ff7094d-1b5c-46da-9ac5-e727b67aad23)
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'test_db',
+        'USER': 'root',
+        'PASSWORD': 'Sunshine7!',
+        'HOST': 'localhost',
+        'PORT': '3306',
+    }
+}
+```
 
 With the following configs `python manage.py migrate` has no errors
 ![image](https://github.com/user-attachments/assets/2328a67b-a0f6-40d3-af8b-c027e25108b8)
