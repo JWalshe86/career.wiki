@@ -112,9 +112,6 @@ DATABASES = {
 }
 ```
 
-With the following configs `python manage.py migrate` has no errors
-![image](https://github.com/user-attachments/assets/2328a67b-a0f6-40d3-af8b-c027e25108b8)
-
 Tables in mysql db shown on DBEAVER
 ![image](https://github.com/user-attachments/assets/ca68ba55-772a-4918-8a38-aac6553e70cb)
 
