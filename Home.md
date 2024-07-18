@@ -6,7 +6,8 @@ www.linkedin.com/in/john-walshe86
 ```
 https://github.com/JWalshe86/
 ```
-[John_Walshe_CV.pdf](https://github.com/user-attachments/files/16282516/John_Walshe_CV.pdf)
+
+[JohnWalshedevcv.pdf](https://github.com/user-attachments/files/16282599/JohnWalshedevcv.pdf)
 
 * [Crushing Digitial Slack](https://app.slack.com/client/TSGLD9K1R/CSWATNBEJ)
 
