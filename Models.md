@@ -71,3 +71,6 @@ Added crispy forms & images are no longer always required
 PDF files going into documents folder by date [how add files to django model](https://stackoverflow.com/questions/5871730/how-to-upload-a-file-in-django)
 ![image](https://github.com/user-attachments/assets/87b8527c-6b79-429b-af01-5f26eba7858d)
 
+Created date/time on job search entries now
+![image](https://github.com/user-attachments/assets/6300b8fb-9be5-4489-9dbb-cb99952f6831)
+
