@@ -67,4 +67,7 @@ Tailored job search form now sending data to mysql db
 Added crispy forms & images are no longer always required
 ![image](https://github.com/user-attachments/assets/1b1e6acd-76b0-44e8-99ac-cabc0da7f8c6)
 
+🎉 
+PDF files going into documents folder by date [how add files to django model](https://stackoverflow.com/questions/5871730/how-to-upload-a-file-in-django)
+![image](https://github.com/user-attachments/assets/87b8527c-6b79-429b-af01-5f26eba7858d)
 
