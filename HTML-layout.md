@@ -250,6 +250,20 @@ STATIC_ROOT = "~/projects/career:w
 /static"
 STATICFILES_DIRS = (os.path.join(BASE_DIR, "static"),)
 
-
+Followed [this](https://github.com/michalsnik/aos/issues/239) & AOS functionality works & all of site appears functional
+```
+<head>
+    <link type="text/css" rel="assets/css/aos.css">
+    <script src="assets/js/aos.js"></script>
+</head>
+<body>
+    <div data-aos="fade-up">
+         Hello
+    </div>
+    <script>
+        AOS.init();
+    </script>
+</body>
+```
 
 
