@@ -74,3 +74,42 @@ PDF files going into documents folder by date [how add files to django model](ht
 Created date/time on job search entries now
 ![image](https://github.com/user-attachments/assets/6300b8fb-9be5-4489-9dbb-cb99952f6831)
 
+
+[Django dropdown model](https://stackoverflow.com/questions/31130706/dropdown-in-django-model)
+Added dropdown for method of search
+![image](https://github.com/user-attachments/assets/666ca8c9-bb66-48a6-83da-71e61c3c1a9d)
+Blank is also allowed for the url input now. 
+Use this for the model
+```
+from django.db import models
+    
+
+METHOD_CHOICES = (
+    ('lkpsearch', 'LKPSearch'),
+    ('cislack', 'CISLACK'),
+    ('lkjobsug', 'LKJOBSUG'),
+    ('inform', 'INFORM'),
+            )
+
+
+class Jobsearch(models.Model):
+    
+
+    organisation = models.CharField(max_length=127)
+    url = models.URLField(max_length=300, null=True, blank=True)
+    contact = models.CharField(max_length=127, null=True, blank=True, default=None)
+    role = models.CharField(blank=True, default=None, max_length=127, null=True)
+    text_used = models.TextField()
+    method = models.CharField(blank=True, choices=METHOD_CHOICES, default='lkpsearch', max_length=127, null=True)
+    response = models.CharField(max_length=127, null=True, blank=True, default=None)
+    search_imgs = models.ImageField(blank=True, upload_to=None)
+    docfile = models.FileField(blank=True, upload_to='documents/%Y/%m/%d')
+    created_at = models.DateTimeField(auto_now_add=True)
+
+
+    def __str__(self):
+        return f'{self.organisation} {self.created_at}'
+```
+
+
+
