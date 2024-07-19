@@ -232,4 +232,4 @@ Used this in job_searches.html
 
 ## Landing Page
 
-
+Going to follow [SA7MAN Design a portfolio website](https://youtu.be/3e8p0R5-b5A?si=yt_4CUiQNR2TOi27)
