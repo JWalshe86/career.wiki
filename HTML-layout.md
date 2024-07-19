@@ -265,5 +265,19 @@ Followed [this](https://github.com/michalsnik/aos/issues/239) & AOS functionalit
     </script>
 </body>
 ```
+### Job search detail page
+To add to view
+```
+def job_search_detail(request, job_search_id):
+    """A view to show job search details"""
 
+    jobdetail = get_object_or_404(Jobsearch, pk=job_search_id)
+
+    context = {
+        "jobdetail": jobdetail,
+    }
+    return render(request, "jobs/job_search_detail.html", context)
+```
+
+🎉 job search detail now displaying
 
