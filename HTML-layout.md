@@ -233,3 +233,23 @@ Used this in job_searches.html
 ## Landing Page
 
 Going to follow [SA7MAN Design a portfolio website](https://youtu.be/3e8p0R5-b5A?si=yt_4CUiQNR2TOi27)
+
+* Downloaded compiled CSS & JS from bootstrap
+* Downloaded zip from [Line Awesome](https://icons8.com/line-awesome)
+* Downloaded from [Animate on scroll](https://michalsnik.github.io/aos/)
+
+After some struggle got style.css to link with index.html through the base.html extension
+
+![image](https://github.com/user-attachments/assets/0185a0fb-b976-4dac-9911-917fbe9672b7)
+
+This is the code I needed in settings.py. In particular the 'STATICFILES_DIRS as this allows {% 'static' css/style.css %} to work in the base template
+# Static files (CSS, JavaScript, Images)
+# https://docs.djangoproject.com/en/5.0/howto/static-files/
+STATIC_URL = "/static/"
+STATIC_ROOT = "~/projects/career:w
+/static"
+STATICFILES_DIRS = (os.path.join(BASE_DIR, "static"),)
+
+
+
+
