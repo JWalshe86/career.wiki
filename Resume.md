@@ -1,6 +1,6 @@
 ## Current CV
+[John_Walshe_CV.pdf (2).pdf](https://github.com/user-attachments/files/16319802/John_Walshe_CV.pdf.2.pdf)
 
-[John_Walshe_CV.pdf](https://github.com/user-attachments/files/16319713/John_Walshe_CV.pdf)
 
 Feedback to add from Malachy
 [searchresponse2.pdf](https://github.com/user-attachments/files/16319509/searchresponse2.pdf)
