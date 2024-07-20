@@ -281,3 +281,19 @@ def job_search_detail(request, job_search_id):
 
 🎉 job search detail now displaying
 
+Images display using static template
+![image](https://github.com/user-attachments/assets/76d152da-0f1e-4535-96f9-e746c464573a)
+
+![image](https://github.com/user-attachments/assets/7ee51d0b-dfff-47b0-bb6f-edb51ef7cb5d)
+
+
+
+
+
+
+
+
+
+
+
+
