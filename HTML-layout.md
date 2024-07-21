@@ -164,6 +164,22 @@ $(document).ready(function(){
 });
 </script>
 ```
+Toast working on main page of site with button
+![image](https://github.com/user-attachments/assets/af59e024-bb56-4244-98d3-9ddaa36932ab)
+```
+document.addEventListener("DOMContentLoaded", function(){
+    var btn = document.getElementById("myBtn");
+    var element = document.getElementById("myToast");
+
+    // Create toast instance
+    var myToast = new bootstrap.Toast(element);
+
+    btn.addEventListener("click", function(){
+        myToast.show();
+    });
+});
+```
+
 
 Going to use [caleb curry's displaying data in html](https://youtu.be/7uVbvKK-AV8?si=wkCfAStJhReGipp1)
 
