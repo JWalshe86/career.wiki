@@ -138,7 +138,32 @@ In the add_data view brings the user to the job search list when a job search ha
 
 Going to look into [Code Institutes Toasts guide](https://learn.codeinstitute.net/courses/course-v1:CodeInstitute+EA101+3/courseware/eb05f06e62c64ac89823cc956fcd8191/9b257df92c9e4149bf90203b6c5ae1af/)
 
+Got a toast to work that's linked to main.js
 
+https://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-toasts.php
+
+```
+<div class="toast bg-primary text-white fade show">
+    <div class="toast-header bg-primary text-white">
+        <strong class="me-auto"><i class="bi-gift-fill"></i> We miss you!</strong>
+        <small>10 mins ago</small>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">
+        It's been a long time since you visited us. We've something special for you. <a href="#" class="text-white">Click here!</a>
+    </div>
+</div>
+```
+
+```
+<script>
+$(document).ready(function(){
+    $("#myBtn").click(function(){
+        $("#myToast").toast("show");
+    });
+});
+</script>
+```
 
 Going to use [caleb curry's displaying data in html](https://youtu.be/7uVbvKK-AV8?si=wkCfAStJhReGipp1)
 
