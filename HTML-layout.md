@@ -128,6 +128,18 @@ Table entry being added to db
 Job searches displaying
 ![image](https://github.com/user-attachments/assets/a3a1916f-6235-427f-a5cc-8a8c3337c044)
 
+## Returns display jobs page when job entered & success message
+
+Using 
+```
+return redirect(reverse("display_data"))
+``` 
+In the add_data view brings the user to the job search list when a job search has been entered. 
+
+Going to look into [Code Institutes Toasts guide](https://learn.codeinstitute.net/courses/course-v1:CodeInstitute+EA101+3/courseware/eb05f06e62c64ac89823cc956fcd8191/9b257df92c9e4149bf90203b6c5ae1af/)
+
+
+
 Going to use [caleb curry's displaying data in html](https://youtu.be/7uVbvKK-AV8?si=wkCfAStJhReGipp1)
 
 Code in job_searches.html
