@@ -339,8 +339,13 @@ Images display using static template
 
 ![image](https://github.com/user-attachments/assets/7ee51d0b-dfff-47b0-bb6f-edb51ef7cb5d)
 
+Using [bootstrap tables](https://getbootstrap.com/docs/4.1/content/tables/)
 
+![image](https://github.com/user-attachments/assets/a7006b94-d5e6-491a-9e8f-1835ce5080c1)
 
+![image](https://github.com/user-attachments/assets/3024dac9-1a24-481b-8d2a-91a81c8fa8ef)
+
+<--------------------------Job search detail page end---------------------------------------->
 
 
 
