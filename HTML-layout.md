@@ -347,6 +347,47 @@ Using [bootstrap tables](https://getbootstrap.com/docs/4.1/content/tables/)
 
 ### Present image if it's available
 
+🐛 
+
+into settings.py I got another error that the page wasn't being found. 
+
+![image](https://github.com/user-attachments/assets/0666da87-4568-4851-a1df-6695c0d90837)
+
+Need the request url not to have the id number in it's path. 
+
+It renders when 'static' is in the path
+![image](https://github.com/user-attachments/assets/87fff1de-74c3-40eb-b9b3-d8cfaea04372)
+
+Need to change where the files are being sent by django
+
+The path to upload to is set in jobs/models.py
+![image](https://github.com/user-attachments/assets/02f4658d-1c5c-441a-8ffc-7c377e72a775)
+I've changed this to include the static dir
+![image](https://github.com/user-attachments/assets/479e2704-e80f-4177-9376-f42e7fbc3245)
+Files now uploading to ~/projects/career/static/documents/2024/07/23
+![image](https://github.com/user-attachments/assets/7383fca1-be3f-4954-8ab9-4a6e28e66f51)
+Which displays without error
+John_Walshe_CV.1_3.pdf
+🎉 pdf now presents on detail template
+![image](https://github.com/user-attachments/assets/57bf6b90-3936-489b-910b-d0918789125a)
+
+Images path is incorrect
+![image](https://github.com/user-attachments/assets/2792338d-ba27-40c4-95d9-04abf71d321e)
+
+Images path was set to none in models.py
+![image](https://github.com/user-attachments/assets/cbf55115-ac42-4a22-b695-62da80857530)
+
+Reset to static/images
+![image](https://github.com/user-attachments/assets/da4f4732-1f38-41b1-a6f1-daf4c54c1d74)
+
+Image renders with / infront of path
+![image](https://github.com/user-attachments/assets/5d2722be-35cd-43e9-ae15-860631d4ac18)
+
+
+![image](https://github.com/user-attachments/assets/52e2fae7-d6a7-4f25-95c0-23c2a19e66d1)
+
+
+
 <--------------------------Job search detail page end---------------------------------------->
 
 
