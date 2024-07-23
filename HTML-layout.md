@@ -351,6 +351,10 @@ Using [bootstrap tables](https://getbootstrap.com/docs/4.1/content/tables/)
 
 into settings.py I got another error that the page wasn't being found. 
 
+looked to [configuring static files](https://djangocentral.com/static-assets-in-django/#google_vignette)
+![image](https://github.com/user-attachments/assets/0d499260-d3bd-496a-a3b4-a4c89b6e0bc4)
+If I change static to documents in the above then it would work but that would stop other static files like css working. 
+
 ![image](https://github.com/user-attachments/assets/0666da87-4568-4851-a1df-6695c0d90837)
 
 Need the request url not to have the id number in it's path. 
