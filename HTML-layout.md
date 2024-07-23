@@ -345,6 +345,8 @@ Using [bootstrap tables](https://getbootstrap.com/docs/4.1/content/tables/)
 
 ![image](https://github.com/user-attachments/assets/3024dac9-1a24-481b-8d2a-91a81c8fa8ef)
 
+### Present image if it's available
+
 <--------------------------Job search detail page end---------------------------------------->
 
 
