@@ -1,0 +1,1 @@
+### success message upon job search update
