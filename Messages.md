@@ -1,1 +1,25 @@
 ### success message upon job search update
+
+```
+<!-- <div class="m-4"> -->
+  	<!-- <p><strong>Note:</strong> By default toasts will automatically hide if you do not set autohide to false.</p> -->
+	<!-- <button type="button" class="btn btn-primary" id="myBtn">Show Toast</button> -->
+    
+    <!-- <div class="toast" id="myToast"> -->
+    <!--     <div class="toast-header"> -->
+    <!--         <strong class="me-auto"><i class="bi-gift-fill"></i> We miss you!</strong> -->
+    <!--         <small>11 mins ago</small> -->
+    <!--         <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button> -->
+    <!--     </div> -->
+    <!--     <div class="toast-body"> -->
+    <!--         It's been a long time since you visited us. We've something special for you. <a href="#">Click here!</a> -->
+    <!--     </div> -->
+    <!-- </div> -->
+```
+
+Toast needs bootstrap.min.css to work
+```
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+```
+
+
