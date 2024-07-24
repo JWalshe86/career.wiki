@@ -1,20 +1,20 @@
 ### success message upon job search update
 
 ```
-<!-- <div class="m-4"> -->
-  	<!-- <p><strong>Note:</strong> By default toasts will automatically hide if you do not set autohide to false.</p> -->
-	<!-- <button type="button" class="btn btn-primary" id="myBtn">Show Toast</button> -->
+<div class="m-4"> 
+  	<p><strong>Note:</strong> By default toasts will automatically hide if you do not set autohide to false.</p> 
+	<button type="button" class="btn btn-primary" id="myBtn">Show Toast</button> 
     
-    <!-- <div class="toast" id="myToast"> -->
-    <!--     <div class="toast-header"> -->
-    <!--         <strong class="me-auto"><i class="bi-gift-fill"></i> We miss you!</strong> -->
-    <!--         <small>11 mins ago</small> -->
-    <!--         <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button> -->
-    <!--     </div> -->
-    <!--     <div class="toast-body"> -->
-    <!--         It's been a long time since you visited us. We've something special for you. <a href="#">Click here!</a> -->
-    <!--     </div> -->
-    <!-- </div> -->
+     <div class="toast" id="myToast"> 
+        <div class="toast-header"> 
+             <strong class="me-auto"><i class="bi-gift-fill"></i> We miss you!</strong> 
+             <small>11 mins ago</small> 
+             <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button> 
+         </div> -->
+         <div class="toast-body"> 
+             It's been a long time since you visited us. We've something special for you. <a href="#">Click here!</a> 
+         </div> 
+     </div> 
 ```
 
 Bootstrap Toast needs bootstrap.min.css & bootstrap.min.js to work
@@ -27,4 +27,6 @@ Bootstrap Toast needs bootstrap.min.css & bootstrap.min.js to work
 🎉 
 ![image](https://github.com/user-attachments/assets/d5a9d31e-bd8b-4b37-8eb1-06c2484e7628)
 This means the base.html extension isn't passing on these links
+Added links to base.html & bootstrap functionality passing over to add data template now
+![image](https://github.com/user-attachments/assets/5337ede6-62fd-4ecd-9bdc-6469854efa3d)
 
