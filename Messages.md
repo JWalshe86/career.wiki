@@ -24,5 +24,7 @@ Bootstrap Toast needs bootstrap.min.css & bootstrap.min.js to work
 ```
  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
 ```
-
+🎉 
+![image](https://github.com/user-attachments/assets/d5a9d31e-bd8b-4b37-8eb1-06c2484e7628)
+This means the base.html extension isn't passing on these links
 
