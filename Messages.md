@@ -47,6 +47,35 @@ def add_data(request):
             return redirect(reverse("display_data"))
 ```
 
+Found solution [here](https://stackoverflow.com/questions/67044129/django-messages-bootstrap-toast-how-to-make-it-work)
+
+Added this to settings.py
+```
+MESSAGE_TAGS = {
+    messages.DEBUG: 'alert-info',
+    messages.INFO: 'alert-info',
+    messages.SUCCESS: 'alert-success',
+    messages.WARNING: 'alert-warning',
+    messages.ERROR: 'alert-danger',
+}
+```
+Then this to my base template
+```
+{% for message in messages %}
+    <div class="alert {{ message.tags }} alert-dismissible shadow fade show" role="alert">
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+        {{ message | safe }}
+    </div>
+{% endfor %}
+```
+
+
+
+
+🎉 Toasts working now
+![image](https://github.com/user-attachments/assets/e13f32ef-420b-430f-b10a-525eef031cdf)
 
 
 
