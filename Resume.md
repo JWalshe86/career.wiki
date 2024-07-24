@@ -1,6 +1,11 @@
-## Current CV
-[John_Walshe_CV.pdf (2).pdf](https://github.com/user-attachments/files/16319802/John_Walshe_CV.pdf.2.pdf)
+### Edit pdf
+[sedja.com](https://www.sejda.com/pdf-editor#results-RAVV5MZQ-202407241123) let me edit site without having a 'free trial'
 
+## Current CV
+[John_Walshe_CV.pdf](https://github.com/user-attachments/files/16360108/John_Walshe_CV.pdf)
+
+### CV site
+[LiveCareer](https://www.livecareer.co.uk/build-cv/final-cv)
 
 Feedback to add from Malachy
 [searchresponse2.pdf](https://github.com/user-attachments/files/16319509/searchresponse2.pdf)
@@ -16,6 +21,4 @@ more great feedback from Malcom
 [malfeedbk2.pdf](https://github.com/user-attachments/files/16360118/malfeedbk2.pdf)
 
 
-[sedja.com](https://www.sejda.com/pdf-editor#results-RAVV5MZQ-202407241123) let me edit site without having a 'free trial'
 
-[John_Walshe_CV.pdf](https://github.com/user-attachments/files/16360108/John_Walshe_CV.pdf)
