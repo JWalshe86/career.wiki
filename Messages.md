@@ -30,3 +30,25 @@ This means the base.html extension isn't passing on these links
 Added links to base.html & bootstrap functionality passing over to add data template now
 ![image](https://github.com/user-attachments/assets/5337ede6-62fd-4ecd-9bdc-6469854efa3d)
 
+🐛 The following code in the add_data view isn't working:
+```
+from django.contrib import messages
+```
+
+```
+def add_data(request):
+    "add data from google sheet"
+    if request.method == "POST":
+        print('in add_data')
+        form = JobsearchForm(request.POST, request.FILES)
+        if form.is_valid():
+            data = form.save()
+            messages.success(request, "Successfully added job application!")
+            return redirect(reverse("display_data"))
+```
+
+
+
+
+
+
