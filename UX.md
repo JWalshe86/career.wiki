@@ -8,7 +8,7 @@ Created an edit template
 
 Edit jobsearch function in view
 ```
-def edit_jobsearch(request, job_search_id):
+def edit_jobsearch(request, job_searchid):
     """Edit a plant in the store"""
     if not request.user.is_superuser:
         messages.error(request, "Sorry, only store owners can do that.")
