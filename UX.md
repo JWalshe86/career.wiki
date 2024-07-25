@@ -42,5 +42,7 @@ Add this to the urls
  path("edit/<int:jobsearch_id>/", views.edit_jobsearch, name="edit_jobsearch"),
 ```
 
+🎉 Prefilled edit form now presents
+![image](https://github.com/user-attachments/assets/3b129c7c-5ba1-4e84-b0f9-55f7a0b740cb)
 
 
