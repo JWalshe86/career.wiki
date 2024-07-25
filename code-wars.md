@@ -119,3 +119,23 @@ print('unique_list', unique_list)
 ```
 
 ![image](https://github.com/user-attachments/assets/236eb184-f658-4188-b7c1-98ca55a64174)
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    sequence = sequence[0]
+    for x in sequence:
+        unique_list.append(x) if x not in unique_list else unique_list
+
+    
+    return list(unique_list)
+```
+
+However, I don't want to print [ or , as unique
+
+unique_list = unique_in_order('[1, 2, 2, 3, 3]')
+
+print('unique_list', unique_list)
+
+![image](https://github.com/user-attachments/assets/e5c838f7-f546-4d7a-b49e-8e387f77e1d0)
+
+
