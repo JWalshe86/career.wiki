@@ -103,4 +103,18 @@ print('unique_list', unique_list)
 
 ```
 ![image](https://github.com/user-attachments/assets/63f13186-e918-4ab1-b888-f55bc8543d70)
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    sequence = sequence[0]
+    for x in sequence:
+        unique_list.append(x) if x not in unique_list else unique_list
+
+    
+    return list(unique_list)
+
+unique_list = unique_in_order('AAAABBBCCDAABBB')
+
+print('unique_list', unique_list)
+```
 
