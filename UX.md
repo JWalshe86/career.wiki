@@ -1,0 +1,1 @@
+## Add update functionality to detail view of job search
