@@ -41,5 +41,39 @@ print('list', x)
 
 ![image](https://github.com/user-attachments/assets/b92fe3f8-024b-410a-ac39-2e4f791e346f)
 
+Trying this [Add values into an empty list from python for loop](https://www.geeksforgeeks.org/add-values-into-an-empty-list-from-python-for-loop/)
+
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    for x in sequence:
+        unique_list.append(x)
 
 
+    return unique_list
+
+unique_list = unique_in_order(12,12,4,3)
+
+print('unique_list', unique_list)
+```
+![image](https://github.com/user-attachments/assets/0684a1e4-18c0-4e3a-809d-06a9885085d3)
+
+Looked at [appending-an-id-to-a-list-if-not-already-present-in-the-list](https://stackoverflow.com/questions/17370984/appending-an-id-to-a-list-if-not-already-present-in-the-list)
+![image](https://github.com/user-attachments/assets/cadf43f7-edb5-4f9e-af7a-7b604ff16852)
+
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    for x in sequence:
+        unique_list.append(x) if x not in unique_list else unique_list
+
+    return unique_list
+
+unique_list = unique_in_order(12,12,4,3)
+
+print('unique_list', unique_list)
+
+```
+
+gives 
+![image](https://github.com/user-attachments/assets/acd18928-4807-4484-9d7c-fe5d583d054d)
