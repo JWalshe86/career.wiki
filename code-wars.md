@@ -81,3 +81,24 @@ gives
 However inserting 'AAAABBBCCDAABBB' gives:
 ![image](https://github.com/user-attachments/assets/c34c9038-9ca4-4906-9a60-6cdf5ed2e541)
 This is because all the values here as seen as one.
+
+[how-do-i-split-a-string-into-a-list-of-characters](https://stackoverflow.com/questions/4978787/how-do-i-split-a-string-into-a-list-of-characters)
+
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    for x in sequence:
+        unique_list.append(x) if x not in unique_list else unique_list
+
+    unique_list = unique_list[0]
+    unique_list = list(unique_list)
+    
+    return list(unique_list)
+
+unique_list = unique_in_order('AAAABBBCCDAABBB')
+
+print('unique_list', unique_list)
+
+```
+![image](https://github.com/user-attachments/assets/63f13186-e918-4ab1-b888-f55bc8543d70)
+
