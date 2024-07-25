@@ -77,3 +77,7 @@ print('unique_list', unique_list)
 
 gives 
 ![image](https://github.com/user-attachments/assets/acd18928-4807-4484-9d7c-fe5d583d054d)
+
+However inserting 'AAAABBBCCDAABBB' gives:
+![image](https://github.com/user-attachments/assets/c34c9038-9ca4-4906-9a60-6cdf5ed2e541)
+This is because all the values here as seen as one.
