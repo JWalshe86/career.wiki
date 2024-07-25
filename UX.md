@@ -38,3 +38,10 @@ def edit_jobsearch(request, job_search_id):
 
     return render(request, template, context)
 ```
+Add this to the urls
+```
+ path("edit/<int:jobsearch_id>/", views.edit_jobsearch, name="edit_jobsearch"),
+```
+
+
+
