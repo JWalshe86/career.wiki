@@ -47,3 +47,6 @@ Add this to the urls
 
 ![image](https://github.com/user-attachments/assets/b8ce840d-e22a-4215-bb5d-81f8f9900978)
 
+Updated in database
+![image](https://github.com/user-attachments/assets/ad62d718-0a43-4cb4-a98d-954625154d3b)
+
