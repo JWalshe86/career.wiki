@@ -118,3 +118,4 @@ unique_list = unique_in_order('AAAABBBCCDAABBB')
 print('unique_list', unique_list)
 ```
 
+![image](https://github.com/user-attachments/assets/236eb184-f658-4188-b7c1-98ca55a64174)
