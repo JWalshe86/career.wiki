@@ -83,6 +83,8 @@ However inserting 'AAAABBBCCDAABBB' gives:
 This is because all the values here as seen as one.
 
 [how-do-i-split-a-string-into-a-list-of-characters](https://stackoverflow.com/questions/4978787/how-do-i-split-a-string-into-a-list-of-characters)
+![image](https://github.com/user-attachments/assets/e4a2251d-7ede-4641-982e-c62130e22f4f)
+
 
 ```
 def unique_in_order(*sequence):
