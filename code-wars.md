@@ -1,4 +1,7 @@
 # code wars
+
+## Unique in Order
+
 Implement the function unique_in_order which takes as argument a sequence and returns a list of items without any elements with the same value next to each other and preserving the original order of elements.
 
 For example:
@@ -137,5 +140,50 @@ unique_list = unique_in_order('[1, 2, 2, 3, 3]')
 print('unique_list', unique_list)
 
 ![image](https://github.com/user-attachments/assets/e5c838f7-f546-4d7a-b49e-8e387f77e1d0)
+
+![image](https://github.com/user-attachments/assets/e2431c2b-56bf-41e0-a1d4-c4b378fa211b)
+
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    sequence = sequence[0]
+    for x in sequence:
+        unique_list.append(x) if x.isalpha() or x.isdigit() and x not in unique_list else unique_list
+
+    
+    return list(unique_list)
+
+unique_list = unique_in_order('[1, 2, 2, 3, 3]')
+
+print('unique_list', unique_list)
+```
+
+![image](https://github.com/user-attachments/assets/86b00975-48fa-4959-8b3d-187550e9baeb)
+
+However this no longer works
+![image](https://github.com/user-attachments/assets/a23cfef3-15e4-4282-92ff-adf1cbba9b8d)
+
+🎉 All 4 entries pass the test with the following code:
+```
+def unique_in_order(*sequence):
+    unique_list = []
+    sequence = sequence[0]
+    for x in sequence:
+        if x.isalpha() or x.isdigit():
+            unique_list.append(x) if x not in unique_list else unique_list
+
+    
+    return list(unique_list)
+
+unique_list = unique_in_order('(1, 2, 2, 3, 3)')
+
+print('unique_list', unique_list)
+```
+
+
+
+
+
+
 
 
