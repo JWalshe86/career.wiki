@@ -51,3 +51,15 @@ Updated in database
 ![image](https://github.com/user-attachments/assets/ad62d718-0a43-4cb4-a98d-954625154d3b)
 
 ## Reverse Display Job Searches
+
+[display newest to oldest](https://stackoverflow.com/questions/30314741/django-date-query-from-newest-to-oldest)
+Placed the following code into the jobsearch model. 
+![image](https://github.com/user-attachments/assets/7223cf72-60f6-44f9-9689-1f353288e460)
+
+
+```
+class Meta:
+        ordering = ['-created_at']
+```
+
+
