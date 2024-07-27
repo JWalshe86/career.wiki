@@ -489,8 +489,9 @@ This works as base.html for jobsearch templates
 
 <--------------------------Job search detail page end---------------------------------------->
 
+## Form Layout 
 
-
+Crispy Forms
 
 
 
