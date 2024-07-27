@@ -390,6 +390,101 @@ Image renders with / infront of path
 
 ![image](https://github.com/user-attachments/assets/52e2fae7-d6a7-4f25-95c0-23c2a19e66d1)
 
+Job search details template rendering works with the following base.html
+```
+      {% block content %} {% endblock %} 
+
+```
+This works as base.html for jobsearch templates
+
+```
+<!doctype html>
+<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+<head>
+<meta charset="UTF-8"> 
+<title>Job Searches</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Walshe Full Stack Developer</title>
+    <link rel="icon" type="image/x-icon" href="{% static 'images/johnwalshesmall-modified.jpg' %}">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"> 
+     <link rel="stylesheet" href="{% static 'css/aos.css' %}">
+      <link rel="stylesheet" href="{% static 'css/style.css' %}">
+      <link rel="stylesheet" href="{% static 'css/line-awesome.min.css' %}"> 
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+
+
+
+
+                                       <!-- HTML Meta Tags -->
+
+				 <!-- Google / Search Engine Tags -->
+    
+ {% block corejs %} {% endblock %}
+{% block extra_js %} {% endblock %}
+ 
+{% for message in messages %}
+    <div class="alert {{ message.tags }} alert-dismissible shadow fade show" role="alert">
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+        {{ message | safe }}
+    </div>
+{% endfor %}
+
+    </head>
+    <body>
+
+                                             <!-- NAVBAR -->
+
+    <nav class="navbar2 navbar-expand-lg navbar-dark static-top">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav text-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#work">Work</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blog">Activity</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+                                <!-- //NAVBAR END -->
+
+      <header class="container-fluid fixed-top">
+      </header>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+      {% block page_header %} {% endblock %} 
+      {% block content %} {% endblock %} 
+      {% block postloadjs %} 
+	  {% endblock %}
+    </body>
+</html>
+```
 
 
 <--------------------------Job search detail page end---------------------------------------->
