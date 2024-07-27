@@ -492,8 +492,9 @@ This works as base.html for jobsearch templates
 ## Form Layout 
 
 Crispy Forms
+This worked [crispy forms for bootstrap 5](https://github.com/django-crispy-forms/crispy-bootstrap5)
 
-
+![image](https://github.com/user-attachments/assets/b52ae935-0686-4dd7-972c-cbba1286ea70)
 
 
 
