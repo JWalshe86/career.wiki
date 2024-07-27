@@ -496,6 +496,10 @@ This worked [crispy forms for bootstrap 5](https://github.com/django-crispy-form
 
 ![image](https://github.com/user-attachments/assets/b52ae935-0686-4dd7-972c-cbba1286ea70)
 
-
+## Display Layout
+```
+as_crispy_field
+```
+works for fields in update form 
 
 
