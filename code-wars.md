@@ -232,7 +232,24 @@ x = better_than_average([41, 75, 72, 56, 80, 82, 81, 33], 50)
 print(x)
 ```
 
+This worked for sum of 41, 75, 72, 56, 80, 82, 81, 33 = 520 Add 50 & divide by 9 = 63.3%
+```
+def better_than_average(class_points, your_points):
+    total_class = []
+    for point in class_points:
+        total_class.append(point)
+    total_class.append(50)
+    q = len(total_class)
+    av = sum(total_class) / q
+    return av
 
+
+x = better_than_average([41, 75, 72, 56, 80, 82, 81, 33], 50)
+print(x)
+
+
+# sum of 41, 75, 72, 56, 80, 82, 81, 33 = 520 Add 50 & divide by 9 = 63.3%
+```
 
 
 
