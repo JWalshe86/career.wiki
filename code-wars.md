@@ -261,7 +261,7 @@ Assume both the given number and the number of times to count will be positive n
 
 Return the results as an array or list ( depending on language ).
 
- test.assert_equals(count_by(1, 5), [1, 2, 3, 4, 5])
+        test.assert_equals(count_by(1, 5), [1, 2, 3, 4, 5]) 🆗 
         test.assert_equals(count_by(2, 5), [2, 4, 6, 8, 10])
         test.assert_equals(count_by(3, 5), [3, 6, 9, 12, 15])
         test.assert_equals(count_by(50, 5), [50, 100, 150, 200, 250])
@@ -273,3 +273,49 @@ Return the results as an array or list ( depending on language ).
 def count_by(x, n):
 // insert code here
 ```
+This works for 1,5
+The first argument in range starts it at index 1, then adding 1 to the n means it stops & makes up for the zero..
+
+![image](https://github.com/user-attachments/assets/26cc7d70-1412-46ea-ab39-a0e235913d3a)
+
+Not working for 2,5
+test.assert_equals(count_by(2, 5), [2, 4, 6, 8, 10])
+
+```
+def count_by(x, n):
+    list = []
+    for i in range(x,n+1):
+//range here (2,6) equates to 2,3,4,5, the third step parameter could be (x*x-1)?
+        list.append(x)
+        
+    return list
+
+x = count_by(2, 5)
+print('list', x)
+```
+Gives: 
+![image](https://github.com/user-attachments/assets/33e2c84a-3d24-410f-8276-edeb678e585e)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
