@@ -61,5 +61,34 @@ Placed the following code into the jobsearch model.
 class Meta:
         ordering = ['-created_at']
 ```
+### copy professional links in nav bar
+
+[Copy url to clipboard](https://codepen.io/andrea89/pen/xYJLxG)
+
+```
+<div class="background">
+<center>
+  <button class="clipboard">Click me to copy current Url</button>
+  <p>Have you already clicked?</p>
+</center>
+</div>
+```
+js
+```
+var $temp = $("<input>");
+var $url = $(location).attr('href');
+
+$('.clipboard').on('click', function() {
+  $("body").append($temp);
+  $temp.val($url).select();
+  document.execCommand("copy");
+  $temp.remove();
+  $("p").text("URL copied!");
+})
+
+```
+adding the above js & html worked
+![image](https://github.com/user-attachments/assets/a2f1e858-deca-490c-a535-7d1a7bb2b589)
+
 
 
