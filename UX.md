@@ -92,3 +92,7 @@ adding the above js & html worked
 
 ## Not proceeding searches move to bottom of display template
 
+In models.py jobsearches display using class Meta & it's the newest created to top of page
+![image](https://github.com/user-attachments/assets/f1f2b74c-62b1-4bcb-a94e-b8a02c48204d)
+
+I want to make it response 'not_proceeding' to bottom of page
