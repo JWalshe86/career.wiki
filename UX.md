@@ -90,5 +90,5 @@ $('.clipboard').on('click', function() {
 adding the above js & html worked
 ![image](https://github.com/user-attachments/assets/a2f1e858-deca-490c-a535-7d1a7bb2b589)
 
-
+## Not proceeding searches move to bottom of display template
 
