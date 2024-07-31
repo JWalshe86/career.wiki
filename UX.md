@@ -96,3 +96,8 @@ In models.py jobsearches display using class Meta & it's the newest created to t
 ![image](https://github.com/user-attachments/assets/f1f2b74c-62b1-4bcb-a94e-b8a02c48204d)
 
 I want to make it response 'not_proceeding' to bottom of page
+
+The annotate method appears to have worked. Got this idea from [stackoverflow](https://stackoverflow.com/questions/2176346/can-django-orm-do-an-order-by-on-a-specific-value-of-a-column)
+![image](https://github.com/user-attachments/assets/0ae4ed0f-90bb-493a-905f-7d1564140f56)
+![image](https://github.com/user-attachments/assets/ef9dc8cc-fcd2-40ee-a4b8-251b7a7a6965)
+
