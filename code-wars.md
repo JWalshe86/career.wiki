@@ -296,7 +296,50 @@ print('list', x)
 Gives: 
 ![image](https://github.com/user-attachments/assets/33e2c84a-3d24-410f-8276-edeb678e585e)
 
+Using n+x means the correct number of numbers in the list is returned each time
+```
+def count_by(x, n):
+    list = []
+    for i in range(x,n+x):
+        list.append(x)
+        
+    return list
 
+x = count_by(3, 5)
+print('list', x)
+```
+This works for 1,5
+```
+def count_by(x, n):
+    list = []
+    for i in range(x,n+x):
+        z = x*i
+        print(i)
+        list.append(z)
+        
+    return list
+
+x = count_by(1, 5)
+print('list', x)
+```
+This works for (1,5),(2,5),(3,5)** actually works for all tests! -> the extra y iterator gives a continuous range that starts from 1
+```
+def count_by(x, n):
+    list = []
+    y = 0
+    for i in range(x,n+x):
+        y = y + 1
+        if x < 2:
+            z = x*i
+        else:
+            z = x*y
+        list.append(z)
+        
+    return list
+
+x = count_by(1, 5)
+print('list', x)
+```
 
 
 
