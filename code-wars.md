@@ -411,8 +411,46 @@ def basic_tests():
 
 ```
 
+This works for adding letters from a-m to one list, and all other letters to another list
+```
+def printer_error(s):
+    y = []
+    z = []
+    x = list(map(chr, range(97, 110)))
+    for i in s:
+        if i in x:
+            
+            y.append(i)
+        else:
+            z.append(i)
+    print('z',z)
+    return 
 
+s="aaaxbbbbyyhwawiwjjjwwm"
+x = printer_error(s)
+print(x)
+```
+This code works for all tests:
+```
+def printer_error(s):
+    y = []
+    z = []
+    x = list(map(chr, range(97, 110)))
+    for i in s:
+        if i in x:
+            
+            y.append(i)
+        else:
+            z.append(i)
+    k = len(s)
+    return f'{len(z)}/{k}'
 
+    return 
+
+s="aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbmmmmmmmmmmmmmmmmmmmxyz"
+x = printer_error(s)
+print(x)
+```
 
 
 
