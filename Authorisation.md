@@ -27,7 +27,10 @@ Login prompt & url on main page
 Logout works
 ![image](https://github.com/user-attachments/assets/8ed0f3ab-b299-49f2-b012-2c35a4084528)
 
-Can only add jobsearch if logged in
+
+
+
+Can only add [job search if superuser](https://stackoverflow.com/questions/65421561/how-can-i-check-if-an-user-is-superuser-in-django)
 In views.py I imported
 ```
 from django.contrib.auth.decorators import login_required 
