@@ -24,5 +24,31 @@ Login renders on /accounts/login
 Login prompt & url on main page
 ![image](https://github.com/user-attachments/assets/5b407041-932b-4c29-9396-b6644b672296)
 
+Logout works
+![image](https://github.com/user-attachments/assets/8ed0f3ab-b299-49f2-b012-2c35a4084528)
+
+Can only add jobsearch if logged in
+In views.py I imported
+```
+from django.contrib.auth.decorators import login_required 
+```
+Then added this to the add job search function
+```
+if request.user.is_superuser:
+```
+User needs to be logged in as superuser to do anything with job searching now
+```
+![image](https://github.com/user-attachments/assets/ac7fe583-d23d-41e9-bc35-2ad4746bcd46)
+
+```
+
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/a8da6744-ad52-4f69-a605-2314dcc70f85)
 
 
