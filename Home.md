@@ -14,5 +14,4 @@ https://github.com/JWalshe86/
 
 https://github.com/user-attachments/assets/620af828-57b0-45fa-93fd-772b89320767
 
-## Linkedin Metrics Page #26
-![image](https://github.com/user-attachments/assets/7f1c368b-cdbf-41ef-bd50-bdc09dfbdeec)
+
