@@ -313,8 +313,16 @@ Vectra IT helpdesk
 
 ### Where CI Alumni have worked end
 
+[how display linkedin analytics](https://authoredup.com/blog/how-to-create-linkedin-analytics-dashboard)
 
 ## Linkedin Metrics Page #26
 ![image](https://github.com/user-attachments/assets/7f1c368b-cdbf-41ef-bd50-bdc09dfbdeec)
+
+Created google sheets chart with linkedin data
+
+![image](https://github.com/user-attachments/assets/e5d7f75b-6a67-4f20-9464-e4d87de55cde)
+
+Going to [bug bytes django charts](https://youtu.be/TcnWEQMT3_A?si=dkZgecua-bqyKHcX)
+
 
 
