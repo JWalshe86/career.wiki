@@ -314,6 +314,7 @@ Vectra IT helpdesk
 ### Where CI Alumni have worked end
 
 
-
+## Linkedin Metrics Page #26
+![image](https://github.com/user-attachments/assets/7f1c368b-cdbf-41ef-bd50-bdc09dfbdeec)
 
 
