@@ -331,4 +331,10 @@ Going to [bug bytes django charts](https://youtu.be/TcnWEQMT3_A?si=dkZgecua-bqyK
 🎉 Chart renders
 ![image](https://github.com/user-attachments/assets/851f8fef-9822-40de-8518-2c8bc9ee5f4c)
 
+DateForm renders
+![image](https://github.com/user-attachments/assets/7afa486c-4862-4689-be31-e17f89f29fcb)
+
+Date filter works
+![image](https://github.com/user-attachments/assets/52daeecd-6e07-4e89-bbf5-07e573cbf740)
+
 
