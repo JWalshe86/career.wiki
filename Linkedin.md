@@ -324,5 +324,11 @@ Created google sheets chart with linkedin data
 
 Going to [bug bytes django charts](https://youtu.be/TcnWEQMT3_A?si=dkZgecua-bqyKHcX)
 
+* Imported plotly module
+* Object count displays using shell_plus from django extensions
+![image](https://github.com/user-attachments/assets/a62b535f-ad43-4d77-b0d3-59f721c04e08)
+
+🎉 Chart renders
+![image](https://github.com/user-attachments/assets/851f8fef-9822-40de-8518-2c8bc9ee5f4c)
 
 
