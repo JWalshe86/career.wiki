@@ -337,4 +337,6 @@ DateForm renders
 Date filter works
 ![image](https://github.com/user-attachments/assets/52daeecd-6e07-4e89-bbf5-07e573cbf740)
 
+## Display chart on dbpage #26
+
 
