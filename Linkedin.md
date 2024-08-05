@@ -343,6 +343,9 @@ Date filter works
 Changed CO2 references to linkedin ones
 ![image](https://github.com/user-attachments/assets/8f947970-4524-4d17-916b-bb3cb644d9ae)
 
+Lkdata being queried now
+![image](https://github.com/user-attachments/assets/1558661c-43fc-40ea-aeae-70b2174e3bba)
+Looks like the old db data though - should be 20 entries
 
 
 
