@@ -347,6 +347,8 @@ Lkdata being queried now
 ![image](https://github.com/user-attachments/assets/1558661c-43fc-40ea-aeae-70b2174e3bba)
 Looks like the old db data though - should be 20 entries
 
+Deleted all 768 tables using django admin & then re uploaded data & now only 18 tables appear
+![image](https://github.com/user-attachments/assets/612c871c-450b-42d6-9193-757768ec3c35)
 
 
 
