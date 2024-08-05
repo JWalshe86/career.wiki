@@ -338,5 +338,14 @@ Date filter works
 ![image](https://github.com/user-attachments/assets/52daeecd-6e07-4e89-bbf5-07e573cbf740)
 
 ## Display chart on dbpage #26
+- Replaced dbpage with chart template
+
+Changed CO2 references to linkedin ones
+![image](https://github.com/user-attachments/assets/8f947970-4524-4d17-916b-bb3cb644d9ae)
+
+
+
+
+
 
 
