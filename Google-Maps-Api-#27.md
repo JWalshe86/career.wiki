@@ -32,5 +32,7 @@ urlpatterns = [
 
 ![image](https://github.com/user-attachments/assets/1db45902-4d8e-408a-a991-d52e8f1d5019)
 
+Geocoding link data displays & css renders
+![image](https://github.com/user-attachments/assets/4321b09d-e682-4cf4-b642-0e2bb3c8f0b1)
 
 
