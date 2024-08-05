@@ -11,3 +11,5 @@ This may have been my issue
 git rm .env --cached
 git commit -m "Stopped tracking .env File"
 ```
+
+![image](https://github.com/user-attachments/assets/91c07b07-b042-48e1-9e01-c4e6bf91f23a)
