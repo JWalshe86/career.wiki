@@ -453,4 +453,19 @@ def chart(request):
 ```
 ![image](https://github.com/user-attachments/assets/c985e589-2d3e-46eb-a36c-8ca6b8b7d5f0)
 
+The following code renders the code on the one page
+```
+def chart(request):
+    lkdata = Lkdata.objects.values()
+    x_data = []
+    y_data = []
+    for i in lkdata:
+        y_data.append(i['impressions'])
+        x_data.append(i['date'])
+   
+    data = px.line(x=x_data, y=y_data, title="Impressions over past week") 
+    chart = data.to_html()
+    return render(request, "jobs/chart.html", context={'chart': chart})
+```
+
 
