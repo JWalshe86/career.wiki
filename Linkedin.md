@@ -467,5 +467,6 @@ def chart(request):
     chart = data.to_html()
     return render(request, "jobs/chart.html", context={'chart': chart})
 ```
+May need to use the formula from McPlantsNavan to get styling of containers correct
 
 
