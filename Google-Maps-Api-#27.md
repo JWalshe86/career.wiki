@@ -35,4 +35,44 @@ urlpatterns = [
 Geocoding link data displays & css renders
 ![image](https://github.com/user-attachments/assets/4321b09d-e682-4cf4-b642-0e2bb3c8f0b1)
 
+## Take data from job searches for geo maps
+
+Updated jobs/models.py 
+```
+class Jobsearch(models.Model):
+    
+
+    name = models.CharField(max_length=127)
+    zipcode = models.CharField(max_length=200,blank=True, null=True)
+    city = models.CharField(max_length=127)
+    country = models.CharField(max_length=200,blank=True, null=True)
+    address = models.CharField(max_length=200,blank=True, null=True)
+    tech = models.CharField(max_length=127, null=True, blank=True)
+    url = models.CharField(max_length=100, null=True, blank=True)
+    role = models.CharField(blank=True, default=None, max_length=127, null=True)
+    text_used = models.TextField(null=True, blank=True)
+    method = models.CharField(blank=True, choices=METHOD_CHOICES, default='lkeasy', max_length=127, null=True)
+    response = models.CharField(blank=True, choices=RESPONSE_CHOICES, default='pending', max_length=127, null=True)
+    search_imgs = models.ImageField(blank=True, upload_to='static/images/%Y/%m/%d')
+    docfile = models.FileField(blank=True, upload_to='static/documents/%Y/%m/%d')
+    created_at = models.DateField(auto_now_add=True)
+    edited_at = models.DateTimeField(auto_now=True)
+
+    lat = models.CharField(max_length=200,blank=True, null=True)
+    lng = models.CharField(max_length=200,blank=True, null=True)
+    place_id = models.CharField(max_length=200,blank=True, null=True)
+
+
+
+    class Meta:
+        ordering = ['-created_at']
+
+
+    def __str__(self):
+        return f'{self.organisation} {self.created_at}'
+```
+
+
+
+
 
