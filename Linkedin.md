@@ -350,6 +350,89 @@ Looks like the old db data though - should be 20 entries
 Deleted all 768 tables using django admin & then re uploaded data & now only 18 tables appear
 ![image](https://github.com/user-attachments/assets/612c871c-450b-42d6-9193-757768ec3c35)
 
+Updated lkdata model to reflect lkdata indicators
+```
+class Lkdata(models.Model):
+    date = models.DateField()
+    impressions = models.IntegerField(blank=True, null=True)
+    unique_views = models.IntegerField(blank=True, null=True)
+    engagements = models.IntegerField(blank=True, null=True)
+    followers = models.IntegerField(blank=True, null=True)
+
+    class Meta:
+        ordering = ('date',)
+
+```
+Edited the csv style with data like so:
+![image](https://github.com/user-attachments/assets/a9dd3957-1d08-4447-8c24-9a14baaff72f)
+
+Code for load_pkdata.py
+```
+import csv
+from django.core.management.base import BaseCommand
+from datetime import date
+from itertools import islice
+from django.conf import settings
+from jobs.models import Lkdata
+
+
+class Command(BaseCommand):
+    help = 'Load data from Linkedin Analytics file'
+
+    def handle(self, *args, **kwargs):
+        datafile = settings.BASE_DIR / 'data' / 'lk_mets.csv'
+
+        with open(datafile, 'r') as csvfile:
+            reader = csv.DictReader(islice(csvfile, None))
+
+            for row in reader:
+                dt = date(
+                year = int(row['year']),
+                month = int(row['month']),
+                day = 1
+                )
+                Lkdata.objects.get_or_create(date=dt, impressions=row['impressions'], 
+                unique_views=row['unique_views'], engagements=row['engagements'], followers=row['followers'])
+
+
+```
+```
+Lkdata.objects.count()
+```
+returns correct score
+![image](https://github.com/user-attachments/assets/3e49572f-ace9-47a8-8a92-600bd3cdfb05)
+
+[Plotly barchart](https://plotly.com/python/bar-charts/)
+
+Made csv data more realistic & comparable
+![image](https://github.com/user-attachments/assets/31f2219c-14f7-4d35-8f12-a135d5658ae6)
+
+using 
+```
+x = dir(lkdata)
+print x
+```
+I was able to get all the attributes of the object lkdata.
+Then using 
+```
+lkdata = Lkdata.objects.values()
+```
+returned the data I need to create a graph
+
+```
+def chart(request):
+    lkdata = Lkdata.objects.values()
+    print('test2', lkdata)
+    x_data = [0,1,2,3]
+    y_data = [x**2 for x in x_data]
+    plot_div = plot([Scatter(x=x_data, y=y_data,
+                        mode='lines', name='test',
+                        opacity=0.8, marker_color='green')],
+               output_type='div')
+    return render(request, "jobs/chart.html", context={'plot_div': plot_div})
+
+```
+![image](https://github.com/user-attachments/assets/c62a9554-96e3-4e04-9e54-307b5c27a863)
 
 
 
