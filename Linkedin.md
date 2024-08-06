@@ -435,5 +435,22 @@ def chart(request):
 ![image](https://github.com/user-attachments/assets/c62a9554-96e3-4e04-9e54-307b5c27a863)
 
 
+This shows dates on x-axis & impressions on y-axis
+```
+def chart(request):
+    lkdata = Lkdata.objects.values()
+    x_data = []
+    y_data = []
+    for i in lkdata:
+        y_data.append(i['impressions'])
+        x_data.append(i['date'])
+
+    plot_div = plot([Scatter(x=x_data, y=y_data,
+                        mode='lines', name='test',
+                        opacity=0.8, marker_color='green')],
+               output_type='div')
+    return render(request, "jobs/chart.html", context={'plot_div': plot_div})
+```
+![image](https://github.com/user-attachments/assets/c985e589-2d3e-46eb-a36c-8ca6b8b7d5f0)
 
 
