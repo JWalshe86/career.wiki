@@ -71,6 +71,14 @@ class Jobsearch(models.Model):
     def __str__(self):
         return f'{self.organisation} {self.created_at}'
 ```
+Changing model from Location to Jobsearch & Jobsearch tables display
+![image](https://github.com/user-attachments/assets/3ee28b12-9e1b-483b-82f9-1e24fe244842)
+
+🐛 
+![image](https://github.com/user-attachments/assets/3b09c788-73f1-4c75-b78d-0db8d3e1154f)
+
+Correct location of maps displaying when data entered:
+![image](https://github.com/user-attachments/assets/e85a6315-5dd9-4ad8-865a-f4e2486eeee3)
 
 
 
