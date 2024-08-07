@@ -1,5 +1,8 @@
 # LinkedIn Activity
 
+[Most Imp Linkedin metrics](https://databox.com/most-important-linkedin-metrics)
+[how display linkedin analytics](https://authoredup.com/blog/how-to-create-linkedin-analytics-dashboard)
+
 ## Search methods
 
 [searching past jobs](https://medium.com/@walshejohnnyw7/33b2dcc7d3cc)
@@ -478,4 +481,5 @@ Jobsearch data entry form renders
 
 Data uploads to db
 ![image](https://github.com/user-attachments/assets/ca2f11af-21ab-47a3-9277-682aaf9d23fa)
+
 
