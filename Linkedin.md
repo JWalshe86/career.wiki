@@ -470,3 +470,8 @@ def chart(request):
 May need to use the formula from McPlantsNavan to get styling of containers correct
 
 ## Create linked in data update form
+
+Using [adding form to update db](https://github.com/JWalshe86/dotfiles_github/wiki/Form#adding-form-to-update-db)
+
+
+
