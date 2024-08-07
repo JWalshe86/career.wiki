@@ -103,7 +103,14 @@ urlpatterns = [
 
 Think I need a [global context variable](https://medium.com/@malvin.lok/how-to-add-global-variable-on-django-template-83e57a96a8b5)
 
+Global context processors working
+![image](https://github.com/user-attachments/assets/cf2363c1-fdd6-4078-9929-f9e2fdaaa7bc)
+This was in settings.py
+![image](https://github.com/user-attachments/assets/f1fb8e09-853f-457e-969f-1843868a2df5)
+This was in jobs/views.py
+![image](https://github.com/user-attachments/assets/a874f367-71d2-4bb6-aec9-93486b3dbd53)
 
+template renders in both jobs & map templates
 
 
 
