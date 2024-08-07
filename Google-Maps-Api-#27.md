@@ -108,7 +108,12 @@ Global context processors working
 This was in settings.py
 ![image](https://github.com/user-attachments/assets/f1fb8e09-853f-457e-969f-1843868a2df5)
 This was in jobs/views.py
-![image](https://github.com/user-attachments/assets/a874f367-71d2-4bb6-aec9-93486b3dbd53)
+```
+def global_variables(request):
+    settings = Lkdata.objects.all() 
+    return {'GLOBAL_XXX': settings}
+```
+
 
 template renders in both jobs & map templates
 
