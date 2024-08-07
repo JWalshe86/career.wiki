@@ -473,5 +473,7 @@ May need to use the formula from McPlantsNavan to get styling of containers corr
 
 Using [adding form to update db](https://github.com/JWalshe86/dotfiles_github/wiki/Form#adding-form-to-update-db)
 
+Jobsearch data entry form renders
+![image](https://github.com/user-attachments/assets/fe799474-cda9-4abf-976f-85d61b4680a2)
 
 
