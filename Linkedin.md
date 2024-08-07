@@ -476,4 +476,6 @@ Using [adding form to update db](https://github.com/JWalshe86/dotfiles_github/wi
 Jobsearch data entry form renders
 ![image](https://github.com/user-attachments/assets/fe799474-cda9-4abf-976f-85d61b4680a2)
 
+Data uploads to db
+![image](https://github.com/user-attachments/assets/ca2f11af-21ab-47a3-9277-682aaf9d23fa)
 
