@@ -80,7 +80,7 @@ Changing model from Location to Jobsearch & Jobsearch tables display
 Correct location of maps displaying when data entered:
 ![image](https://github.com/user-attachments/assets/e85a6315-5dd9-4ad8-865a-f4e2486eeee3)
 
-
+## Move google maps to dashboard
 
 
 
