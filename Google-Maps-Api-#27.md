@@ -117,6 +117,13 @@ def global_variables(request):
 
 template renders in both jobs & map templates
 
+Rendering lkdata from map view
+![image](https://github.com/user-attachments/assets/f00a79ac-feec-44eb-a636-0e5908570b50)
+
+🎉 🎉 🥇 
+data from lkdata & maps render on same template using single view
+![image](https://github.com/user-attachments/assets/9d54c884-fa1f-4586-a1d9-158b55195bcc)
+
 
 
 
