@@ -483,5 +483,7 @@ Data uploads to db
 ![image](https://github.com/user-attachments/assets/ca2f11af-21ab-47a3-9277-682aaf9d23fa)
 
 Going to apply [Tableau Visualization with linkedin data](https://youtu.be/vsX0GxmW7gg?si=f272dY3d8S7BycMX)
+Requested data from linkedin
+![image](https://github.com/user-attachments/assets/2ed80a4f-63ec-4e54-96e8-d947be59b561)
 
 
