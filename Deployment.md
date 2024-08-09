@@ -11,3 +11,5 @@ Added these config vars:
 ![image](https://github.com/user-attachments/assets/90148237-a00e-49b1-aa0e-72d3007796ef)
 
 ![image](https://github.com/user-attachments/assets/a10f88f7-aada-4727-af56-29fa5f8b4ce4)
+
+https://whitenoise.readthedocs.io/en/stable/django.html
