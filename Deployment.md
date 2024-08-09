@@ -15,3 +15,7 @@ Added these config vars:
 https://whitenoise.readthedocs.io/en/stable/django.html
 whitenoise worked
 ![image](https://github.com/user-attachments/assets/d9579a5a-9219-427a-ab70-635dc9a07a2f)
+
+
+
+
