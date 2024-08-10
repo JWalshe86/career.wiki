@@ -486,5 +486,5 @@ Going to apply [Tableau Visualization with linkedin data](https://youtu.be/vsX0G
 Requested data from linkedin
 ![image](https://github.com/user-attachments/assets/2ed80a4f-63ec-4e54-96e8-d947be59b561)
 
-
+[linkedin data displaying on tableau](https://public.tableau.com/app/profile/john.walshe/viz/linkedindata8_8_24/Dashboard1?publish=yes)
 
