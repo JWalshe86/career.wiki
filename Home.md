@@ -14,4 +14,6 @@ https://github.com/JWalshe86/
 
 https://github.com/user-attachments/assets/620af828-57b0-45fa-93fd-772b89320767
 
+## Bug Index
 
+[Postgres x, y value error] (https://github.com/JWalshe86/career/wiki/Deployment#bug-postgres-value-error)
