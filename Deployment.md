@@ -25,6 +25,14 @@ Cannot accept list of column references or list of columns for both `x` and `y`.
 
 Was able to reproduce locally, by connecting to postgres db
 
+Importing pgadmin from pypy
+```
+pip install pgadmin4
+Username = jwalshedev@gmail.com & password is the default
+
+```
+![image](https://github.com/user-attachments/assets/67c98490-84b8-446f-b309-adf26da13904)
+
 
 
 
