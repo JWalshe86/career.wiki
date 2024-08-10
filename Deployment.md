@@ -17,11 +17,13 @@ whitenoise worked
 ![image](https://github.com/user-attachments/assets/d9579a5a-9219-427a-ab70-635dc9a07a2f)
 
 
-🐛 ValueError 
+## BUG: Postgres Value error
 ```
 Cannot accept list of column references or list of columns for both `x` and `y`.
 ```
 ![image](https://github.com/user-attachments/assets/24889bb7-d478-4f3f-9109-5cad5260ced2)
+
+Was able to reproduce locally, by connecting to postgres db
 
 
 
