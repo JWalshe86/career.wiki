@@ -11,9 +11,6 @@ https://github.com/JWalshe86/
 
 * [Crushing Digitial Slack](https://app.slack.com/client/TSGLD9K1R/CSWATNBEJ)
 
-
-https://github.com/user-attachments/assets/620af828-57b0-45fa-93fd-772b89320767
-
 ## Bug Index
 
 [Postgres x, y value error] (https://github.com/JWalshe86/career/wiki/Deployment#bug-postgres-value-error)
