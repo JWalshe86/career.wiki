@@ -125,6 +125,13 @@ data from lkdata & maps render on same template using single view
 ![image](https://github.com/user-attachments/assets/9d54c884-fa1f-4586-a1d9-158b55195bcc)
 
 
+[google-maps-working-locally-but-not-on-heroku](https://stackoverflow.com/questions/47965914/google-maps-working-locally-but-not-on-heroku)
+```
+uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'lat')
+```
+This error only arrises on heroku
 
-
+![image](https://github.com/user-attachments/assets/a1ec98c3-3964-4bda-9e47-9729926ec420)
+![image](https://github.com/user-attachments/assets/cfde39bf-6dfe-496b-a6af-89f223e82abb)
+There's no map data in the postgres db, I updated it using a data command for the local mysql 
 
