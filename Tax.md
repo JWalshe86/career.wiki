@@ -17,3 +17,19 @@ Enterprise Ireland
 SEAI
 Government
 [business funding and grant opportunities](https://www.citizensinformation.ie/en/employment/types-of-employment/self-employment/setting-up-a-business-in-ireland#lcb145) available.
+
+NACE CODE = 6201
+Unable to apply through 'My Account'
+![image](https://github.com/user-attachments/assets/e068f19f-c67c-44ec-a746-1e6d7ccd0e42)
+
+Unable to apply through 'ROS' 
+
+![image](https://github.com/user-attachments/assets/0ab19cef-645d-4f1f-83b9-3d5968685bac)
+
+
+
+
+
+
+
+
