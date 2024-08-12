@@ -50,3 +50,5 @@ Heroku has a page with all postgres db settings.
 Found data relating to heroku & local in pgadmin
 ![image](https://github.com/user-attachments/assets/ee5bacf3-a22e-4def-9857-6ea9929af49d)
 
+Changes made in UI now reflected in pgadmin
+![image](https://github.com/user-attachments/assets/35033760-5c8b-454d-b3dd-347768bf5ef8)
