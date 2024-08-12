@@ -30,10 +30,23 @@ ALTER USER postgres with encrypted password 'Sunshine7!';
 *** psql on the terminal seems to have given these commands automatically
 
 
-
-
-
-
 ![image](https://github.com/user-attachments/assets/38327de4-c672-49b0-92a4-f7dda43dcf16)
 
+```
+import pprint  # Makes it sooo pretty :)
+from django.db import connection
+print(pprint.pformat(connection.settings_dict))
+```
+Shows a different db is being used...
+![image](https://github.com/user-attachments/assets/83457c07-02c8-47a8-8ff0-6463c8dc499c)
+
+
+## [Connect to heroku db using pgadmin](https://stackoverflow.com/questions/11769860/connect-to-a-heroku-database-with-pgadmin)
+Heroku has a page with all postgres db settings.
+
+![image](https://github.com/user-attachments/assets/45efc002-620d-4a6b-adf2-b8135c6cf7ec)
+
+
+Found data relating to heroku & local in pgadmin
+![image](https://github.com/user-attachments/assets/ee5bacf3-a22e-4def-9857-6ea9929af49d)
 
