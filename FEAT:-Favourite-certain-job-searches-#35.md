@@ -15,26 +15,37 @@ Put this in favs template
 {% extends 'base.html' %}
 
 {% block content %}
-{{ jobsearch }}
+
+{{ favs }}
 {% endblock %}
 ```
 
 Created this url
 ```
-path("favs/<int:jobsearch_id>/", views.favs_display, name="favs_display"), 
+ path("favs/", views.favs_display, name="favs_display"),
+ 
 ```
 
-Created this def in jobs/views.py
+Created this def in jobs/views.py returns objects where favourite value is True. (https://www.w3schools.com/django/django_queryset_filter.php)
 ```
-def favs_display(request, jobsearch_id):
+def favs_display(request):
     
-    jobsearch = get_object_or_404(Jobsearch, pk=jobsearch_id)
+    favs = Jobsearch.objects.filter(favourite = True).values()
+
     context = {
-        "jobsearch": jobsearch,
+        "favs": favs,
     }
         
     return render(request, "jobs/favourites.html", context)
 
 ```
+object where value for favourite is True renders 
 
-![image](https://github.com/user-attachments/assets/232f172b-cf13-4b1f-80f0-4ca8d0c02516)
+🎉 
+![image](https://github.com/user-attachments/assets/c6e10332-b4c7-4036-aa0e-9fe35bb70519)
+
+
+
+
+
+
