@@ -16,9 +16,21 @@ Put this in favs template
 
 {% block content %}
 
-{{ favs }}
+{% for fav in favs %}
+<div class="container">
+<div class="row">
+<div class="col">
+{{ fav.name }}
+</div>
+<div class="col">
+{{ fav.status }}
+</div>
+</div>
+</div>
+{% endfor %}
+
+
 {% endblock %}
-```
 
 Created this url
 ```
@@ -42,8 +54,7 @@ def favs_display(request):
 object where value for favourite is True renders 
 
 🎉 
-![image](https://github.com/user-attachments/assets/c6e10332-b4c7-4036-aa0e-9fe35bb70519)
-
+![image](https://github.com/user-attachments/assets/bec36287-84f2-4e19-ba21-fa0c35809287)
 
 
 
