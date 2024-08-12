@@ -26,7 +26,13 @@ Unable to apply through 'ROS'
 
 ![image](https://github.com/user-attachments/assets/0ab19cef-645d-4f1f-83b9-3d5968685bac)
 
+Emailed revenue
+```
+I'm exploring setting up my own company. It says I need to become a sole trader. However, I can't progress with this, as I get a response saying I need to be either single or the assessable spouse. 
+I can't seem to do it through ROS either, as it says I should have an Irish tax registration number already registered for a business. It then says to register on MyAccount, which as stated I can't. 
 
+Any help on this would be much appreciated. 
+```
 
 
 
