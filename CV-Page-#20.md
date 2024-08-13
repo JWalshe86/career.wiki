@@ -32,6 +32,8 @@ Re-run streamlit to apply changes
 
 Didn't get greenset error when removed specific version for it in requirements.txt
 
+Deploys to Heroku but only if deployed separately to career main app
+![image](https://github.com/user-attachments/assets/21656d71-1818-44b4-bc8c-cf796fd53f24)
 
 
 
