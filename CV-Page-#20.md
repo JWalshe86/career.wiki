@@ -31,6 +31,11 @@ streamlit run app.py
 ```
 To use streamlit's native styling option created a folder in root .streamlit & made a config.toml file
 Re-run streamlit to apply changes
+Procfile
+```
+web: sh setup.sh && streamlit run app.py
+```
+
 
 ## [Deploy to Heroku](https://youtu.be/nJHrSvYxzjE?si=ZtcfGmOGpFI03FEP)
 
