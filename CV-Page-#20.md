@@ -1,5 +1,7 @@
 # [Build A Digital Resume](https://youtu.be/BXAeMICmUSQ?si=0tV3uiYiOzvNjLma)
 
+[Sven-Bo Github](https://github.com/Sven-Bo/digital-resume-template-streamlit)
+
 Created a cv.css file in assets
 ```
 z ~/projects/career/assets/css
