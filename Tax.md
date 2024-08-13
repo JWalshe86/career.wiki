@@ -18,7 +18,10 @@ SEAI
 Government
 [business funding and grant opportunities](https://www.citizensinformation.ie/en/employment/types-of-employment/self-employment/setting-up-a-business-in-ireland#lcb145) available.
 
-NACE CODE = 6201
+NACE CODE = 
+```
+6201
+```
 Unable to apply through 'My Account'
 ![image](https://github.com/user-attachments/assets/e068f19f-c67c-44ec-a746-1e6d7ccd0e42)
 
@@ -33,7 +36,8 @@ I can't seem to do it through ROS either, as it says I should have an Irish tax 
 
 Any help on this would be much appreciated. 
 ```
-
+I went ahead and clicked I was the assessable spouse anyway
+![image](https://github.com/user-attachments/assets/4532d0ce-f876-4f0c-8724-4a8700876cc0)
 
 
 
