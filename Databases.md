@@ -1,6 +1,6 @@
 # Heroku Database Postgres
 
-# settings.py settings for pg db local & heroku
+## settings.py settings for pg db local & heroku
 
 ```
 # Database
