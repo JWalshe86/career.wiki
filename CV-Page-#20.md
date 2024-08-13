@@ -3,7 +3,7 @@
 [Sven-Bo Github](https://github.com/Sven-Bo/digital-resume-template-streamlit)
 
 ```
-sudo pip install streamlit Pillow
+pip install streamlit Pillow
 ```
 
 Created a cv.css file in assets
