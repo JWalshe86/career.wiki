@@ -2,9 +2,6 @@
 
 [Google Gmail API Anthony Brunson](https://youtu.be/j_ilbyXwIzI?si=S7s5e3yXyhzltaiP)
 
-"""
-tst
-"""
 
 Go to career project
 """
