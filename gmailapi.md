@@ -82,5 +82,4 @@ if __name__ == "__main__":
   main()
 ```
 ![image](https://github.com/user-attachments/assets/1f89ad0d-4ca4-448a-bf52-e032a1cee6e3)
-![test](img/test.png)
 
