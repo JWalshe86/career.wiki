@@ -77,7 +77,8 @@ Then this to my base template
 🎉 Toasts working now
 ![image](https://github.com/user-attachments/assets/e13f32ef-420b-430f-b10a-525eef031cdf)
 
-
+Clicking close on the messages now works. Answer found using chatgpt
+"If you're using Bootstrap 5, ensure that Popper.js is included, and you might also need to check if you’re using the correct data attributes (data-bs-* instead of data-*)."
 
 
 
