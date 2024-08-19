@@ -345,6 +345,41 @@ def jobs_searched(request):
         return render(request, "jobs/job_searches.html", context)
 ```
 
+- [x] Dropdown for professional links
+```
+               <div class="dropdown">
+	  <button class="navbar2 text-white dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+		Prof Links
+	  </button>
+	  <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton2">
+                    <li class="nav-item">
+			    <a class="dropdown-item" href="//www.linkedin.com/in/john-walshe86">LinkedIn</a>
+                    </li>
+                    <li class="nav-item">
+			    <a class="dropdown-item" href="https://github.com/JWalshe86">Github</a>
+                    </li>
+                    <li class="nav-item">
+			    <a class="dropdown-item" href="https://johnwalshecv-622b04707fbb.herokuapp.com/">CV</a>
+                    </li>
+                    
+	  </ul>
+	       </div>	
+```
+
+- [x] Correct color jobsearch dropdown background
+Used `bg-dark` & `text-white` on dropdown classes
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
