@@ -369,8 +369,100 @@ def jobs_searched(request):
 - [x] Correct color jobsearch dropdown background
 Used `bg-dark` & `text-white` on dropdown classes
 
+- [x] Reduce job searches card height
+
+The following reduces padding by a third:
+```
+.card-body, .card-footer {
+    padding: calc(1rem / 3); /* Reduce the padding by a third */
+}
+```
+
+- [] Add click if fav to job searched page too
+
+This text prevented data.favourite overflowing the card
+```
+<div class="card-body pb-0">
+    <a href="{% url 'jobsearch_detail' data.id %}">
+        <div class="d-flex justify-content-between align-items-center">
+            <p class="lead mb-0 text-left font-weight-bold text-truncate" style="flex-shrink: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;">{{ data.name }}</p>
+            <span style="flex-shrink: 0;">{{ data.favourite }}</span>
+        </div>
+    </a>
+</div>
+```
+
+Explanation:
+flex-shrink: 1;: This allows the title (data.name) to shrink if necessary, preventing it from overflowing the card.
+overflow: hidden; white-space: nowrap; text-overflow: ellipsis;: These CSS properties ensure that if the title is too long, it will be truncated with an ellipsis (...) instead of overflowing.
+flex-shrink: 0;: This ensures that the data.favourite element does not shrink and remains visible on the right.
 
 
+To add star if favourite == True
+
+```
+<div class="card-body pb-0">
+    <a href="{% url 'jobsearch_detail' data.id %}">
+        <div class="d-flex justify-content-between align-items-center">
+            <p class="lead mb-0 text-left font-weight-bold text-truncate">{{ data.name }}</p>
+            <span class="ms-2">
+                {% if data.favourite %}
+                    &#9733;  <!-- Unicode character for a filled star (★) -->
+                {% endif %}
+            </span>
+        </div>
+    </a>
+</div>
+```
+
+![stars](img/stars.png)
+
+- [x] List of default eircodes for areas e.g. Foto Island for Cork, Trinity for Dub
+
+Updated Jobsearch model with Choices for eircode
+
+- [x] oom into Leinster on map by default
+
+```
+function initMap(){
+    // Coordinates for a central point in Leinster, Ireland (Dublin)
+    var leinsterCoords = { lat: 53.3498, lng: -6.2603 }; // Dublin coordinates
+    
+    var locations = {{ locations|safe }};
+    var infoWindow = [];
+
+    map = new google.maps.Map(document.getElementById("map"),{
+        center: leinsterCoords, 
+        zoom: 8,  // Adjust the zoom level as needed; 8 is a good level for a province
+    });
+
+    locations.forEach(function (location){
+        var marker = new google.maps.Marker({
+            position: {lat: location.lat, lng: location.lng}, 
+            map: map, 
+            title: location.name
+        });
+
+        var infowindow = new google.maps.InfoWindow({
+            content: location.name, 
+        });
+
+        infoWindow.push(infowindow);
+
+        marker.addListener('click', function(){
+            infoWindow.forEach(function(iw){
+                iw.close();
+            });
+
+            infowindow.open(map, marker);
+        });
+    });
+}
+```
+
+Explanation:
+leinsterCoords: This variable holds the coordinates for Dublin, which is in Leinster. If you prefer a different location within Leinster, you can replace these coordinates with the latitude and longitude of that location.
+zoom: 8: A zoom level of 8 should provide a good view of the Leinster province. You can adjust this value to zoom in or out further.
 
 
 
