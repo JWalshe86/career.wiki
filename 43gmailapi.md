@@ -160,7 +160,7 @@ if __name__ == "__main__":
     for email in unread_emails:
         print(f"Email ID: {email['id']}, From: {email['sender']}, Subject: {email['subject']}, Snippet: {email['snippet']}")
 ```
-
+c652d311
 If content of email has 'unfortunately' text turn red
 
 
@@ -264,6 +264,108 @@ CSS Styling: The .highlight class is defined in the <style> block to turn text c
 Summary
 Python: Adds a highlight flag to email data if the snippet contains specific keywords.
 HTML: Applies the highlight CSS class conditionally based on the flag, styling emails containing the keyword "unfortunately" with red text.
+
+
+Navbar display unread email count
+
+
+Base.html
+```
+<!doctype html>
+{% load static %}
+<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Searches</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/main.css'%}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+
+    <!-- NAVBAR -->
+    <nav class="navbar2 navbar-expand-lg navbar-dark static-top">
+        <div class="container">
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav text-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="http://127.0.0.1:8000/">Home</a>
+                    </li>
+                </ul>
+                <!-- Unread Emails Count -->
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'jobs_dashboard_with_emails' %}">
+                            <i class="bi bi-envelope"></i> 
+                            Unread Messages: <span class="badge bg-danger">{{ unread_email_count }}</span>
+                        </a>
+                    </li>
+                </ul>
+                <!-- Add more nav items as needed -->
+            </div>
+        </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- Your page content -->
+    {% block content %} {% endblock %}
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src='{% static 'js/main.js' %}'></script>
+    {% block postloadjs %} {% endblock %}
+</body>
+</html>
+```
+
+jobs_dashboard_with_emails view
+```
+def jobs_dashboard_with_emails(request):
+    key = settings.GOOGLE_API_KEY
+    eligible_locations = Jobsearch.objects.filter(place_id__isnull=False)
+    locations = []
+
+    for a in eligible_locations:
+        data = {
+            'lat': float(a.lat),
+            'lng': float(a.lng),
+            'name': a.name
+        }
+        locations.append(data)
+
+    email_subjects = get_unread_emails()
+    unread_email_count = len(email_subjects)  # Calculate the number of unread emails
+
+    return render(request, "jobs/jobs_dashboard.html", context={
+        'key': key,
+        'locations': locations,
+        'email_subjects': email_subjects,
+        'unread_email_count': unread_email_count,  # Pass the unread email count to the template
+    })
+```
+
+HTML Template Changes: Added a new ul element in the navbar to display the unread messages count. The count is displayed using a badge element next to an envelope icon for visual indication.
+
+View Changes: Updated the view to calculate the number of unread emails and passed this count to the template. This count is used in the template to show how many unread messages are present.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
