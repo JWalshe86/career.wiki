@@ -1,4 +1,10 @@
-# Add daily weekly task checklist to dashboard
+# [Add daily weekly task checklist to dashboard](https://github.com/JWalshe86/career/wiki/43-tasks)
+
+
+![cord.coexamp](img/cord.coexamp.png)
+
+
+
 ```
 - [] Direct email 1 job daily
 - [] Publish one code article weekly on linkedin
