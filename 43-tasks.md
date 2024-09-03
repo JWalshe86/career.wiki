@@ -6,10 +6,13 @@
 
 
 ```
+
+- [] DM is best strategy - getting info and connection
 - [] Direct email 1 job daily
 - [] Publish one code article weekly on linkedin
 - [] Share personal website this month
 - [] Meaningfully engage with others post once weekly
+- [] Send DMs to minimum 10 peope PER 'fav' company
 ```
 
 [Denis Ivy: To Do App](https://youtu.be/4RWFvXDUmjo?si=sTOtVp01OXH1Xc70)
@@ -26,6 +29,16 @@ class Task(models.Model):
 
     def __str__(self):
         return self.title
+```
+
+* Send note with connection message
+```
+Hey whoever, Great to meet you on here!
+
+I'm a Software Developer on the hunt for a new role and when I noticed Code Institute
+open a Dev role, I wanted to reach out to learn if it's a potential fit!
+
+Really appreciate your support! 
 ```
 
 
